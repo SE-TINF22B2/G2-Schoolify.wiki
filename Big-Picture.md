@@ -1,1 +1,9 @@
+## Ziele
 
+Unser Projekt, _Schoolify_ hat mehrere verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
+
+Zusätzlich zu den Zielen unseres Projektes für die Kunden, möchten wir uns als angehende Entwickler natürlich auch in die richtige "Arbeitswelt" reinversetzen und dabei wichtige Lektionen für den Bereich Softwareentwicklung lernen. Dabei wollen wir uns als Team gegenseitig unterstützen und somit alle Stärken vereinen und Schwächen gegenseitig ausbessern.
+
+## Inhalte
+
+Inhaltlich möchten wir für das Frontend `Next.js` mit `Typescript` und `React` verwenden. Für das Backend setzen wir auf `Nest.js` ebenfalls mit `Typescript`. `Bootstrap` wird unser CSS Framework sein, mit dem wir die Webseite grundlegend Designen möchten. Unsere Daten speichern wir auf einer `MongoDB` Datenbank mit `Prisma` als ORM.
