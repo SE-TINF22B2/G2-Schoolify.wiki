@@ -1,1 +1,1 @@
-Hier stehen alle Informationen zur lokalen Entwicklung von Schoolify
+Hier stehen alle Informationen zur lokalen Entwicklung von Schoolify.
