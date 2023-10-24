@@ -1,1 +1,0 @@
-Hier stehen Informationen zur Entwicklung des Backends.
