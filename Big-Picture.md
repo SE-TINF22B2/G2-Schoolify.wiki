@@ -1,3 +1,6 @@
+## Übersicht
+_Schoolify_ ist ein Schulplaner, der Schülern und Lehrern gleichermaßen Vorteile bietet. Schüler erhalten eine benutzerfreundliche Plattform zur besseren Organisation ihres schulischen Lebens, während Lehrer die Möglichkeit haben, den Fortschritt der Schüler zu verfolgen  und den Unterricht besser zu organisieren. Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten.
+
 ## Ziele
 
 Unser Projekt, _Schoolify_ hat mehrere verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
