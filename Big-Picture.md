@@ -8,10 +8,29 @@ Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler u
 
 ## Ziele
 
-Unser Projekt, **Schoolify**, verfolgt mehrere verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
+Unser Projekt, **Schoolify**, verfolgt verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
 
-Zusätzlich zu den Zielen unseres Projektes für die Kunden, möchten wir uns als angehende Entwickler natürlich auch in die richtige "Arbeitswelt" reinversetzen und dabei wichtige Lektionen für den Bereich Softwareentwicklung lernen. Dabei wollen wir uns als Team gegenseitig unterstützen und somit alle Stärken vereinen und Schwächen gegenseitig ausbessern.
+Kurz zusammengefasst umfasst das Projekt folgende Ziele:## 
+1. **Effiziente Schulorganisation**: Schoolify bietet Schülern und Lehrern eine benutzerfreundliche Plattform zur Organisation des Schulalltags, einschließlich Stundenplänen, Mensaplänen, Notenverwaltung, Hausaufgaben und Prüfungsterminen.
+
+2. **Zeitersparnis**: Schüler verbringen weniger Zeit mit dem Suchen nach Informationen und mehr Zeit mit dem Lernen. Lehrer optimieren ihre Terminplanung und die Kommunikation mit Schülern und Eltern.
+
+3. **Integration von Google Maps**: Schoolify integriert die Google Maps-API, um Schülern den Schulweg zu erleichtern, indem es und den kürzesten Weg zur Schule anzeigt.
+
+4. **Lernen in der Praxis**: Als angehende Entwickler möchten wir uns natürlich auch in die richtige "Arbeitswelt" reinversetzen und wichtige Lektionen für den Bereich Softwareentwicklung lernen. Dabei wollen wir uns als Team gegenseitig unterstützen und somit alle Stärken vereinen und Schwächen gegenseitig ausbessern.
+
+
+## Wichtige Merkmale
+Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
+1. **Benutzerfreundliche Oberfläche**: Eine intuitive Plattform, die leicht zugänglich ist und sowohl von Schülern als auch Lehrern einfach genutzt werden kann.
+2. **Personalisierte Ansichten**: Schoolify bietet verschiedene Ansichten, je nach Nutzerrolle, um relevante Informationen anzuzeigen.
+3. **Organisations-Tools**: Kalender, Hausaufgabenverwaltung und Erinnerungen, um die Planung und Organisation zu unterstützen.
+4. **Benachrichtigungen und Erinnerungen**: Schoolify wird Benutzer mit wichtigen Benachrichtigungen und Erinnerungen über anstehende Aufgaben, Prüfungen und Veranstaltungen unterstützen, um sicherzustellen, dass nichts übersehen wird.
+
 
 ## Inhalte
 
 Inhaltlich möchten wir für das Frontend `Next.js` mit `Typescript` und `React` verwenden. Für das Backend setzen wir auf `Nest.js` ebenfalls mit `Typescript`. `Bootstrap` wird unser CSS Framework sein, mit dem wir die Webseite grundlegend Designen möchten. Unsere Daten speichern wir auf einer `MongoDB` Datenbank mit `Prisma` als ORM.
+
+## Zusammenfassung
+Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
