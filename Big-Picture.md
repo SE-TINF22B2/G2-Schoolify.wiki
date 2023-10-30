@@ -10,7 +10,7 @@ Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler u
 
 Unser Projekt, **Schoolify**, verfolgt verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
 
-Kurz zusammengefasst umfasst das Projekt folgende Ziele:## 
+Kurz zusammengefasst umfasst das Projekt folgende Ziele:
 1. **Effiziente Schulorganisation**: Schoolify bietet Schülern und Lehrern eine benutzerfreundliche Plattform zur Organisation des Schulalltags, einschließlich Stundenplänen, Mensaplänen, Notenverwaltung, Hausaufgaben und Prüfungsterminen.
 
 2. **Zeitersparnis**: Schüler verbringen weniger Zeit mit dem Suchen nach Informationen und mehr Zeit mit dem Lernen. Lehrer optimieren ihre Terminplanung und die Kommunikation mit Schülern und Eltern.
