@@ -1,4 +1,6 @@
 # Technologien
+Für unser Backend haben wir uns im Rahmen unseres Projekts für das Framework NestJS entschieden. Um auf unsere Daten in der MongoDB zuzugreifen, verwenden wir das ORM Prisma.
+In den folgenden Kapiteln werden die Gründe für die Verwendung dieser Technologien erläutert. 
 
 ## NestJS
 
