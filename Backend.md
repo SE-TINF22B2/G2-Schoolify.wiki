@@ -1,6 +1,6 @@
-## Technologien
+# Technologien
 
-### NestJS
+## NestJS
 
 Wir haben uns für NestJS als unser BackEnd Framework entschieden.
 Da unser Schulplanner ein sehr komplexes Projekt wird, ist uns ein modulares und skalierbares Framework wichtig.
@@ -13,6 +13,6 @@ Dazu bietet NestJS eine CLI die den Entwickler bei der Initialisierung, Entwickl
 
 Nachteile dieses Frameworks für unser Projekt ist einerseits seine steile Lernkurve und die fehlende Erfahrung mit diesem Framework in unserem Team
 
-### Prisma
+## Prisma
 
-### MongoDB
+## MongoDB
