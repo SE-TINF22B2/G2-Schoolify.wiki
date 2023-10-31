@@ -13,6 +13,8 @@ Dazu bietet NestJS eine CLI die den Entwickler bei der Initialisierung, Entwickl
 
 Nachteile dieses Frameworks für unser Projekt ist einerseits seine steile Lernkurve und die fehlende Erfahrung mit diesem Framework in unserem Team
 
+## API-Dokumentation
+
 ## Prisma
 
 ## MongoDB
