@@ -12,3 +12,7 @@ NestJS besitzt ebenfalls eine herausragende Dokumentation, die für alle Funktio
 Dazu bietet NestJS eine CLI die den Entwickler bei der Initialisierung, Entwicklung und Wartung unterstützt. Die NestJS CLI verwendet best-practice Architektur Schemata um gut strukturierte Applikationen zu fördern.
 
 Nachteile dieses Frameworks für unser Projekt ist einerseits seine steile Lernkurve und die fehlende Erfahrung mit diesem Framework in unserem Team
+
+### Prisma
+
+### MongoDB
