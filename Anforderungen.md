@@ -48,8 +48,8 @@ Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern
 # Funktionale Anforderungen
 
 ### Schüler werden auf dem neusten Stand gehalten 
-Die App soll Schülern die Möglichkeit bieten ins Schulleben mit einbezogen zu werden und alle wichtige Termine auf einen Blick zu sehen
-Ein Punkt davon ist, dass Schüler in einer sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
+Die App soll Schülern die Möglichkeit bieten ins Schulleben mit einbezogen zu werden und alle wichtige Termine auf einen Blick zu sehen.
+Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
 Die Termine sollen folgendes beinhalten: 
 - Ferienanfang und Ende 
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
