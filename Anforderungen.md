@@ -55,7 +55,16 @@ Die Termine sollen folgendes beinhalten:
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
 
 ### Stundenplan
+Der Stundenplan soll Schülern die Möglichkeit bieten alle Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
+Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
+
+Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen und sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet sind von der Schulleitung eingetragen werden.
+
+### Notenübersicht
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den entsprechenden Fächern einsehen zu können. 
+Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf ein Fach klicken. 
+
+Lehrer können in einer Eingabemaske die Note eintragen, indem sie den Schüler und das Fach auswählen und den Notenwert eintragen. 
 
 
 
