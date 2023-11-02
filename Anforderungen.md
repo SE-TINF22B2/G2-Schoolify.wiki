@@ -5,9 +5,11 @@
 Schüler erhalten durch **Schoolify** eine benutzerfreundliche Plattform zur besseren Organisation ihres schulischen Lebens. Sie können ihren Schulalltag strukturieren und verlieren weniger Zeit durch aufwendiges Suchen nach Informationen. Gleichzeitig haben Lehrer die Möglichkeit, den Fortschritt der Schüler zu verfolgen und den Unterricht besser zu organisieren. 
 Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten.
 Zentral soll die Lösung folgende Funktionen enthalten: 
-- Terminverwaltung von Schülern und Lehrern: Klausuren, Stundenpläne, Ferien
+
+- Schüler werden auf dem neusten Stand gehalten (wichtige Termine, sowie aktuelle Nachrichten der Schule)
+- Studenplan
 - Mensaplan
-- 
+- Notenübersicht 
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
@@ -40,5 +42,11 @@ Inhaltlich möchten wir für das Frontend `Next.js` mit `Typescript` und `React`
 ## Zusammenfassung
 Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
 # Funktionale Anforderungen
+### Schüler werden auf dem neusten Stand gehalten 
+Eine wichtiges Grundfeature der App ist es Schüler ins Schulleben miteinzubeziehen, dazu ist es wichtiges, dass sie immer auf dem neusten Stand sind. 
+Ein Punkt davon ist, dass Schüler in einer sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
+Die Termine sollen folgendes beinhalten: 
+- Ferienanfang und Ende 
+- Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
 
 # Nicht funktionale Anforderungen
