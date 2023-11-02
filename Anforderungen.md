@@ -6,10 +6,10 @@ Schüler erhalten durch **Schoolify** eine benutzerfreundliche Plattform zur bes
 Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten.
 Zentral soll die Lösung folgende Funktionen enthalten: 
 
-- Schüler werden auf dem neusten Stand gehalten (wichtige Termine, sowie aktuelle Nachrichten der Schule)
-- Studenplan
-- Mensaplan
-- Notenübersicht 
+- Schüler werden auf dem **neusten Stand** gehalten (wichtige Termine, sowie aktuelle Nachrichten der Schule)
+- **Studenplan**
+- **Mensaplan**
+- **Notenübersicht** 
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
