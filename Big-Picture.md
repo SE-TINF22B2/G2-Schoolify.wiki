@@ -2,7 +2,11 @@
 **Schoolify** ist ein Web-basierter Schulplaner, der das Problem der mangelnden Organisation im schulischen Alltag löst. Viele Schüler und Lehrer haben Schwierigkeiten, den Überblick über Stundenpläne, Noten, Hausaufgaben und Prüfungstermine zu behalten. Dies führt oft zu Stress, Fehlern und ineffizienter Nutzung von Ressourcen.
 
 Schüler erhalten durch **Schoolify** eine benutzerfreundliche Plattform zur besseren Organisation ihres schulischen Lebens. Sie können ihren Schulalltag strukturieren und verlieren weniger Zeit durch aufwendiges Suchen nach Informationen. Gleichzeitig haben Lehrer die Möglichkeit, den Fortschritt der Schüler zu verfolgen und den Unterricht besser zu organisieren. 
-Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten. 
+Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten.
+Zentral soll die Lösung folgende Funktionen enthalten: 
+- Terminverwaltung von Schülern und Lehrern: Klausuren, Stundenpläne, Ferien
+- Mensaplan
+- 
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
