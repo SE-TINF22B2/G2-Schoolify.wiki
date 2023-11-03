@@ -3,5 +3,5 @@ Unser Team besteht aus 6 Mitgliedern:
 - Jeremie Bents
 - Marvin Lindern
 - Lara Langnau 
-- Yannis Moser (Scrum Master)
+- Yannis Moser (SCRUM Master)
 - Gerrit Grätz (Product Owner)
