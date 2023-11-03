@@ -55,11 +55,11 @@ Die Termine sollen folgendes beinhalten:
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
 
 ### Stundenplan
-Der Stundenplan soll Schülern die Möglichkeit bieten alle Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
+Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
 
-Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen und sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet sind von der Schulleitung eingetragen werden.
-Des werden Stundenausfälle oder Vertretungen angezeigt, falls eine Lehrkraft krank oder verhindert ist. 
+Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen, sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet und von der Schulleitung eingetragen werden.
+Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombination mit der **Abwesenheitsverwaltung** die Möglichkeit bieten, Stundenausfälle, Vertretungen oder andere Änderungen schnell einzutragen und anzuzeigen, um so Schüler auf dem aktuellsten Stand zu halten. 
 
 ### Mensaplan 
 Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
