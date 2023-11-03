@@ -59,6 +59,12 @@ Der Stundenplan soll Schülern die Möglichkeit bieten alle Schulstunden eines T
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
 
 Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen und sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet sind von der Schulleitung eingetragen werden.
+Des werden Stundenausfälle oder Vertretungen angezeigt, falls eine Lehrkraft krank oder verhindert ist. 
+
+### Mensaplan 
+Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
+
+Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden. 
 
 ### Notenübersicht
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den entsprechenden Fächern einsehen zu können. 
@@ -70,3 +76,7 @@ Lehrer können in einer Eingabemaske die Note eintragen, indem sie den Schüler 
 
 
 # Nicht funktionale Anforderungen
+
+### Sichere Speicherung und Übertragung der Daten
+Die Anwendung soll Schülern und Lehrern die Möglichkeit geben ihre Daten sicher aufrufen und eintragen zu können, ohne, dass fremde diese einlesen können. 
+Zum einen sollen Schüler die Gewissheit haben, dass ihre Noten nur von Ihnen selbst und dem Lehrer einsehbar sind. Zum anderen müssen Lehrer sich sicher sein können, dass die Noten die sie eintragen zur dem entsprechendem Schüler sichtbar sind. 
