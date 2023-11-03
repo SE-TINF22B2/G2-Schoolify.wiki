@@ -13,6 +13,8 @@ Zentral soll die Lösung folgende Funktionen enthalten:
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
+Diese Dokumentation dient der klaren Definition von Erwartungen an die Anwendung. Die Struktur ist so aufgebaut, dass es eine klare Darstellung der Ziele und Anforderungen bietet. Die nachfolgende Dokumentation dient als Grundlage für die folgenden Design- und Entwicklungsphasen, um anhand der hier definierten Anforderungen stets auf die angesetzten Ziele hinzuarbeiten.
+
 ## Ziele
 
 Unser Projekt, **Schoolify**, verfolgt verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir Google Maps integrieren, damit Schüler über die Webseite ihren Schulweg sofort angezeigt bekommen und nicht selbstständig auf Google Maps nachschauen müssen.
