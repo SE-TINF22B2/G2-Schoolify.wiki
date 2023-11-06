@@ -77,10 +77,10 @@ Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen G
 Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden. 
 
 ### Leistungsübersicht
-Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den entsprechenden Fächern einsehen zu können. 
-Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf ein Fach klicken. 
+Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern einsehen zu können. 
+Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf eines der Fächer klicken. 
 
-Lehrer können in einer Eingabemaske die Note eintragen, indem sie den Schüler und das Fach auswählen und den Notenwert eintragen. 
+Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
 
 
 
