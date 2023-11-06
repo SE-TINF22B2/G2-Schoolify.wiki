@@ -61,9 +61,8 @@ Die Termine sollen beispielsweise folgendes beinhalten:
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
 
 **Kartendienst, Öffnungszeiten und Telefonnummern**  
-Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule berechnen zu lassen und Öffnungszeiten und die Telefonnummern des Sekretariat anzeigen. 
+Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule oder zum Ort wichtiger schulischer Termine (z.B. Abiball) berechnen zu lassen. Zudem soll die Anwendung die Möglichkeit fähig sein Öffnungszeiten und die Telefonnummern des Sekretariates anzuzeigen. 
 Diese Informationen sollen auf der Detailseite der Schule zu finden sein.
-
 
 ### Stundenplan
 Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
