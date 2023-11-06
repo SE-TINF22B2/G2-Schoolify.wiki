@@ -6,10 +6,11 @@ Schüler erhalten durch **Schoolify** eine benutzerfreundliche Plattform zur bes
 Dieser innovative Schulplaner fördert eine effiziente Planung und schafft somit eine optimale Lernumgebung für alle Beteiligten.
 Zentral soll die Lösung folgende Funktionen enthalten: 
 
-- Schüler werden auf dem **neusten Stand** gehalten (wichtige Termine, sowie aktuelle Nachrichten der Schule)
-- **Studenplan**
-- **Mensaplan**
-- **Notenübersicht** 
+1. **Informationssystem**: Termine, aktuelle Nachrichten der Schule, Kartendienst (Google Maps API), Öffnungszeiten und Telefonnummern
+2. **Studenplan**
+3. **Mensaplan**
+4. **Leistungsübersicht** 
+5. **Abwesenheitsverwaltung**
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
@@ -49,12 +50,19 @@ Unsere **Daten** speichern wir auf einer `MongoDB` Datenbank mit `Prisma` als OR
 Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
 # Funktionale Anforderungen
 
-### Schüler werden auf dem neusten Stand gehalten 
-Die Anwendung soll Schülern die Möglichkeit bieten sich über aktuelle Ereignisse und wichtige Termine zu informieren.
+### Informationssystem
+**Termine und aktuelle Nachrichten der Schule**
+Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich über aktuelle Ereignisse und Termine zu informieren.
 Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
-Die Termine sollen folgendes beinhalten: 
+Die Termine sollen beispielsweise folgendes beinhalten: 
 - Ferienanfang und Ende 
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
+
+Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
+
+**Kartendienst, Öffnungszeiten und Telefonnummern**
+Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule berechnen zu lassen und Öffnungszeiten und die Telefonnummern des Sekretariat anzeigen. 
+
 
 ### Stundenplan
 Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
@@ -68,7 +76,7 @@ Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen G
 
 Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden. 
 
-### Notenübersicht
+### Leistungsübersicht
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den entsprechenden Fächern einsehen zu können. 
 Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf ein Fach klicken. 
 
