@@ -51,7 +51,7 @@ Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern
 # Funktionale Anforderungen
 
 ### Informationssystem
-**Termine und aktuelle Nachrichten der Schule**
+**Termine und aktuelle Nachrichten der Schule**   
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich über aktuelle Ereignisse und Termine zu informieren.
 Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
 Die Termine sollen beispielsweise folgendes beinhalten: 
@@ -60,8 +60,9 @@ Die Termine sollen beispielsweise folgendes beinhalten:
 
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
 
-**Kartendienst, Öffnungszeiten und Telefonnummern**
+**Kartendienst, Öffnungszeiten und Telefonnummern**  
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule berechnen zu lassen und Öffnungszeiten und die Telefonnummern des Sekretariat anzeigen. 
+Diese Informationen sollen auf der Detailseite der Schule zu finden sein.
 
 
 ### Stundenplan
@@ -90,6 +91,7 @@ Lehrer können in einer Eingabemaske die Note eintragen, indem sie den Schüler 
 ### Sichere Speicherung und Übertragung der Daten
 Die Anwendung soll Schülern und Lehrern die Möglichkeit geben ihre Daten sicher aufrufen und eintragen zu können, ohne, dass fremde diese einlesen können. 
 Zum einen sollen Schüler die Gewissheit haben, dass ihre Noten nur von Ihnen selbst und dem Lehrer einsehbar sind. Zum anderen müssen Lehrer sich sicher sein können, dass die Noten die sie eintragen zur dem entsprechendem Schüler sichtbar sind. 
+Um dies zu realisieren 
 
 ### Benutzerfreundlich
 Die Anwendung soll allen Nutzern die Möglichkeit geben Informationen möglichst schnell und von überall abrufen zu können. 
