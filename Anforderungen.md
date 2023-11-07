@@ -1,0 +1,1 @@
+[Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%93%9D-Anforderungen#big-picture)
