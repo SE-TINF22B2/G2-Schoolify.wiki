@@ -1,1 +1,2 @@
-Welcome to the schoolify wiki!
+Willkommen beim Schoolify Wiki.
+
