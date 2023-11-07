@@ -38,14 +38,6 @@ Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
 4. **Benachrichtigungen und Erinnerungen**: Schoolify wird Benutzer mit wichtigen Benachrichtigungen und Erinnerungen über anstehende Aufgaben, Prüfungen und Veranstaltungen unterstützen, um sicherzustellen, dass nichts übersehen wird.
 
 
-## Technologien
-
-Für das **Frontend** verwenden wir `Next.js` mit `Typescript` und `React` verwenden. 
-
-Für das **Backend** setzen wir auf `Nest.js` ebenfalls mit `Typescript`. 
-
-Unsere **Daten** speichern wir auf einer `MongoDB` Datenbank mit `Prisma` als ORM.
-
 ## Zusammenfassung
 Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
 # Funktionale Anforderungen
