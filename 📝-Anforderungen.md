@@ -40,6 +40,7 @@ Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
 
 ## Zusammenfassung
 Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
+
 # Funktionale Anforderungen
 
 ### Informationssystem
