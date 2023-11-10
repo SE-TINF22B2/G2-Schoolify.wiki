@@ -1,7 +1,7 @@
 📝 Anforderungen 
-* [Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%93%9D-Anforderungen#big-picture)
-* [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%93%9D-Anforderungen#funktionale-anforderungen)
-* [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%93%9D-Anforderungen#nicht-funktionale-anforderungen) 
+* [Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
+* [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
+* [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
 
 ⚙️ Technologien 
 * [Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
