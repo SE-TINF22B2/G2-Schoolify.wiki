@@ -11,4 +11,4 @@
 * [Frontend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%96%A5%EF%B8%8F-Frontend)
 
 Dokumentation
-* [API-Dokumentation]()
+* [API-Dokumentation](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/API%E2%80%90Dokumentation)
