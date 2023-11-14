@@ -1,14 +1,14 @@
 💡 Allgemeines 
-* [👥 Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+* 👥 [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
 
 📝 Anforderungen 
-* [🖼️ Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
-* [ Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
-* [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
+* 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
+* 🛠️ [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
+* 🔎 [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
 
 ⚙️ Technologien 
-* [🧮 Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
-* [🖥️ Frontend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%96%A5%EF%B8%8F-Frontend)
+* 🧮 [Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
+* 🖥️ [Frontend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%96%A5%EF%B8%8F-Frontend)
 
 📄 Dokumentation
 * [API-Dokumentation](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/API%E2%80%90Dokumentation)
