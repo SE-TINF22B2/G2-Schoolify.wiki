@@ -1,4 +1,6 @@
-Willkommen beim Schoolify Wiki.
+Willkommen beim Schoolify Wiki. Hier stehen alle wichtigen Informationen zu unserem Projekt und den enthaltenen Funktionen.
+
+Das Wiki ist wie folgt gegliedert:
 
 💡 Allgemeines 
 * 👥 [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
