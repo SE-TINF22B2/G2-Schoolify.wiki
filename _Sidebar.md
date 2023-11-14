@@ -2,7 +2,7 @@
 * 👥 [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
 
 📝 Anforderungen 
-* 🖼️ [Big Picture](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
+* 🖼️ [Big Picture: Überblick und Ziele](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
 * 🛠️ [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
 * 🔎 [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
 
