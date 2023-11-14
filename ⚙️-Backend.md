@@ -28,8 +28,10 @@ Das Dokumentmodell von MongoDB Atlas ermöglicht Entwicklern, Daten in Form von 
 ### Kompatibilität:
 
 Nest.js -> [x] Prisma [x] MongoDB
-MongoDB -> [x] Prisma [x] MongoDB
-Prisma -> [x] Prisma [x] MongoDB
+
+MongoDB -> [x] Prisma [x] Nest.js 
+
+Prisma -> [x] Nest.js [x] MongoDB
 
 ### Beurteilung:
 
