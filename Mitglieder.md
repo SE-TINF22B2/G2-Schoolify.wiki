@@ -1,5 +1,5 @@
 Unser Team besteht aus 6 Mitgliedern: 
-- Til Weber
+- Til Weber (Designer & Full Stack Developer)
 - Jeremie Bents (HR, Datenbankadministrator)
 - Marvin Lindner (Designer & Full Stack Developer)
 - Lara Langnau 
