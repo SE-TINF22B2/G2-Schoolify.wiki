@@ -5,7 +5,6 @@
 * 🖼️ [Big Picture: Überblick und Ziele](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
 * 🛠️ [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
 * 🔎 [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
-* 📱 [User Interface](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/User-Interface)
 
 ⚙️ Technologien 
 * 🧮 [Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
