@@ -8,7 +8,7 @@ Die Termine sollen beispielsweise folgendes beinhalten:
 
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
 <details>
-    <summary>click to expand</summary>
+    <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
 </details>
 
@@ -19,17 +19,26 @@ Diese Informationen sollen auf der Detailseite der Schule zu finden sein.
 ### Stundenplan
 Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
-![Stundenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/12cfcab3-4ecf-4f25-b435-a6ecba176f96)
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/12cfcab3-4ecf-4f25-b435-a6ecba176f96"  alt="image.png"/>
+</details>
 
 Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen, sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet und von der Schulleitung eingetragen werden.
 Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombination mit der **Abwesenheitsverwaltung** die Möglichkeit bieten, Stundenausfälle, Vertretungen oder andere Änderungen schnell einzutragen und anzuzeigen, um so Schüler auf dem aktuellsten Stand zu halten. 
 
 ### Mensaplan 
 Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
-![Mensaplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff)
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff"  alt="image.png"/>
+</details>
 
 Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
-![MensaplanerstellungsSeite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/c50e0f75-e26f-4585-8639-066099574c42)
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/c50e0f75-e26f-4585-8639-066099574c42"  alt="image.png"/>
+</details>
 
 
 ### Leistungsübersicht
