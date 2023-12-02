@@ -23,10 +23,16 @@ Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombina
 Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
 ![Mensaplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff)
 
-Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden. 
+Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
+![MensaplanerstellungsSeite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/c50e0f75-e26f-4585-8639-066099574c42)
+
 
 ### Leistungsübersicht
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern einsehen zu können. 
 Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf eines der Fächer klicken. 
 
+
 Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
+![NotenÜbersicht](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/2e85b48c-a60b-4389-91a2-156713cd38c5)
+
+![Notenvergabe](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1)
