@@ -5,9 +5,9 @@ Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen un
 Die Termine sollen beispielsweise folgendes beinhalten: 
 - Ferienanfang und Ende 
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
-![Startseite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3)
 
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
+![Startseite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3)
 
 **Kartendienst, Öffnungszeiten und Telefonnummern**  
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule oder zum Ort wichtiger schulischer Termine (z.B. Abiball) berechnen zu lassen. Zudem soll die Anwendung die Möglichkeit fähig sein Öffnungszeiten und die Telefonnummern des Sekretariates anzuzeigen. 
