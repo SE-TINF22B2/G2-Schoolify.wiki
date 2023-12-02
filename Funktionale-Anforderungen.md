@@ -44,10 +44,15 @@ Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Geri
 ### Leistungsübersicht
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern einsehen zu können. 
 Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf eines der Fächer klicken. 
-![NotenSchüler](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/d67f909e-9a48-4940-823e-6758a14e0934)
-
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/d67f909e-9a48-4940-823e-6758a14e0934"  alt="image.png"/>
+</details>
 
 Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
 ![NotenÜbersicht](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/2e85b48c-a60b-4389-91a2-156713cd38c5)
-
-![Notenvergabe](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1)
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/2e85b48c-a60b-4389-91a2-156713cd38c5"  alt="image.png"/>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1"  alt="image.png"/>
+</details>
