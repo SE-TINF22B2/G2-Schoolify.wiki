@@ -52,6 +52,6 @@ Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Bl
 Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
 <details>
     <summary>Mockup</summary>
-    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/2e85b48c-a60b-4389-91a2-156713cd38c5"  alt="image.png"/>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/51368657-7470-412a-a97c-0f60c80ee266"  alt="image.png"/>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1"  alt="image.png"/>
 </details>
