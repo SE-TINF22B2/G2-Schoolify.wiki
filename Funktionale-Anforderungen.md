@@ -21,8 +21,8 @@ Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombina
 
 ### Mensaplan 
 Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
-<details>
-<summary>Mockup</summary>
+<> <details>
+<> <summary>Mockup</summary>
 ![Mensaplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff)
 </details>
 
