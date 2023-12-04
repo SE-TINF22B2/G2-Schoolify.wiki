@@ -12,12 +12,12 @@ Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer s
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
 </details>
 
-**Wetterdienst
+### Wetterdienst
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten das aktuelle Wetter und das Wetter der nächsten Tage anzeigen zu lassen. 
 Somit können sie sich entsprechend vorbereiten und entscheiden, wie sie zur Schule kommen und was anziehen. 
 <details>
     <summary>Mockup</summary>
-    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/12cfcab3-4ecf-4f25-b435-a6ecba176f96"  alt="image.png"/>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/74531172/2cd82889-1d94-421e-b3d9-c8bcc9efe523"  alt="image.png"/>
 </details>
 
 ### Stundenplan
