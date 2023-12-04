@@ -12,9 +12,13 @@ Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer s
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
 </details>
 
-**Kartendienst, Öffnungszeiten und Telefonnummern**  
-Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten die Route zur Schule oder zum Ort wichtiger schulischer Termine (z.B. Abiball) berechnen zu lassen. Zudem soll die Anwendung die Möglichkeit fähig sein Öffnungszeiten und die Telefonnummern des Sekretariates anzuzeigen. 
-Diese Informationen sollen auf der Detailseite der Schule zu finden sein.
+**Wetterdienst
+Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten das aktuelle Wetter und das Wetter der nächsten Tage anzeigen zu lassen. 
+Somit können sie sich entsprechend vorbereiten und entscheiden, wie sie zur Schule kommen und was anziehen. 
+<details>
+    <summary>Mockup</summary>
+    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/12cfcab3-4ecf-4f25-b435-a6ecba176f96"  alt="image.png"/>
+</details>
 
 ### Stundenplan
 Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
