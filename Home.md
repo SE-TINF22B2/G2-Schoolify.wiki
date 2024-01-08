@@ -9,7 +9,7 @@ Das Wiki ist wie folgt gegliedert:
 * 🖼️ [Big Picture: Überblick und Ziele](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
 * 🛠️ [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen)
 * 🔎 [Nicht Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
-* [Weitere Mockups](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Weitere-Mockups)
+* 🏞️ [Weitere Mockups](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Weitere-Mockups)
 
 ⚙️ Technologien 
 * 🧮 [Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
