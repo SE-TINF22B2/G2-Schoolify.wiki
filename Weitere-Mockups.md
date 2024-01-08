@@ -1,14 +1,29 @@
 # Schüler
 # Login and Signup
 ![Sign in](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/985b1839-5c3c-421c-96f3-b0c9311ae8a0)
-# Stundenplan (Monats Ansicht)
-# Einstellungen
-# Abwesenheit
+
+## Stundenplan (Monats Ansicht)
+![Terminkalender](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/0b4b42a7-32dc-40bf-9d78-d833fab4da44)
+
+## Einstellungen
+![Settings](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/e65b7a46-0eca-4d37-af5e-563db480f268)
+
+## Abwesenheit
+![Abwesenheit](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/4ce76818-aec6-42db-9da7-e3c33ab56b97)
 
 # Lehrer
 ## Notenvergabe
+![Notenvergabe](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/6bc37f4d-d154-46c4-a266-1c24e8a9eeef)
+
 ## Klassenbuch
+![Klassenbuch](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/916f9575-01c6-4983-ab67-02506370a8bd)
 
 # Admin
 ## Lehrer Liste
+![Klassen Liste](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/519f01d4-0702-4a9b-a932-89a383f5bdb9)
+
+### Klassen Seite
+![Klassen Seite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/07a1269c-b2e8-4595-a5da-0495a452e06f)
+
 ## Klassen Liste
+![Schüler Seite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/97d6942e-133e-4db4-b978-0d89d2c8c60c)
