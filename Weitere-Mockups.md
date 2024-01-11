@@ -30,3 +30,6 @@
 
 ## Schüler Seite
 ![Schüler Seite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/97d6942e-133e-4db4-b978-0d89d2c8c60c)
+
+## Notifications
+![Notifications](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/647b1def-b1db-4485-aa21-41639ac42578)
