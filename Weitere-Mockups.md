@@ -22,6 +22,9 @@
 ## Klassen Liste
 ![Klassen Liste](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/519f01d4-0702-4a9b-a932-89a383f5bdb9)
 
+## Lehrer Liste
+![Lehrer Liste](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/025ccf9b-8f82-49fa-818f-a2a16d91dc92)
+
 ### Klassen Seite
 ![Klassen Seite](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/07a1269c-b2e8-4595-a5da-0495a452e06f)
 
