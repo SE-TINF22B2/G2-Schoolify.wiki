@@ -10,7 +10,11 @@ Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer s
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
-    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/9411d46c-222f-4682-85bc-3b4cf39d7584" alt ="image.png"/>
+    <details>
+         <summary>Mobile Mockups</summary>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/9411d46c-222f-4682-85bc-3b4cf39d7584" alt ="image.png"/>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/8477c33a-bda0-4643-a33c-13a1959ed488" alt ="image.png"/>
+    </details>
 
 </details>
 
