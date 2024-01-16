@@ -47,6 +47,10 @@ Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen G
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff"  alt="image.png"/>
+    <details>
+         <summary>Mobile Mockups</summary>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/2530cf9c-f0f2-4464-899f-165dec69148b" alt ="image.png"/>
+    </details>
 </details>
 
 Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
