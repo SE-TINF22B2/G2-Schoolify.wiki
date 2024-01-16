@@ -10,6 +10,7 @@ Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer s
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
+  
 </details>
 
 ### Wetterdienst
