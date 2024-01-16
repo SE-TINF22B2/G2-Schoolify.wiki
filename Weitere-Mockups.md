@@ -1,6 +1,12 @@
 # Schüler
 # Login and Signup
 ![Sign in](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/985b1839-5c3c-421c-96f3-b0c9311ae8a0)
+<details>
+         <summary>Mobile</summary>
+         
+![log in](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/4c45e22e-5b5a-46bc-a7a4-e816667f7449)
+
+</details>
 
 ## Stundenplan (Monats Ansicht)
 ![Terminkalender](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/0b4b42a7-32dc-40bf-9d78-d833fab4da44)
