@@ -43,6 +43,14 @@
 
 ## Klassenbuch
 ![Klassenbuch](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/916f9575-01c6-4983-ab67-02506370a8bd)
+<details>
+         <summary>Mobile</summary>
+
+![teacher - classbook](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/7526b2b3-7c4f-4150-a302-6e693bda9119)
+![teacher - classbook2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/fab84bdc-616f-4878-b492-7609177cc5f2)
+![teacher - classbook3](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/4c7be461-5a67-40ad-99eb-7dbf5786e8ed)
+
+</details>
 
 # Admin
 ## Klassen Liste
