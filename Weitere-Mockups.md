@@ -24,6 +24,12 @@
 
 ## Abwesenheit
 ![Abwesenheit](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/4ce76818-aec6-42db-9da7-e3c33ab56b97)
+<details>
+         <summary>Mobile</summary>
+         
+![sicknote](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/a29b1508-f3c6-46e1-b772-b515df6793a2)
+
+</details>
 
 # Lehrer
 ## Notenvergabe
