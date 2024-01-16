@@ -66,6 +66,10 @@ Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Bl
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/d67f909e-9a48-4940-823e-6758a14e0934"  alt="image.png"/>
+    <details>
+         <summary>Mobile Mockups</summary>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/ecaa1e0a-83b6-4ffd-abff-ca8aea35e659" alt ="image.png"/>
+    </details>
 </details>
 
 Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
