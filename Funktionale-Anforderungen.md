@@ -32,6 +32,11 @@ Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde an
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/12cfcab3-4ecf-4f25-b435-a6ecba176f96"  alt="image.png"/>
+    <details>
+         <summary>Mobile Mockups</summary>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/77a0bad4-3e75-4e4e-aa46-b3c25e9210fe" alt ="image.png"/>
+         <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/368dac53-bb8b-4622-9b2f-e1afeb837fe7" alt ="image.png"/>
+    </details>
 </details>
 
 Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen, sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet und von der Schulleitung eingetragen werden.
