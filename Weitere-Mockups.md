@@ -34,6 +34,12 @@
 # Lehrer
 ## Notenvergabe
 ![Notenvergabe](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/6bc37f4d-d154-46c4-a266-1c24e8a9eeef)
+<details>
+         <summary>Mobile</summary>
+         
+![teacher - grades](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/8b1bbec2-e248-4b94-a024-ea2b5e7ef600)
+
+</details>
 
 ## Klassenbuch
 ![Klassenbuch](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/916f9575-01c6-4983-ab67-02506370a8bd)
