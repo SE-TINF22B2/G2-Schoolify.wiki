@@ -13,6 +13,14 @@
 
 ## Einstellungen
 ![Settings](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/e65b7a46-0eca-4d37-af5e-563db480f268)
+<details>
+         <summary>Mobile</summary>
+         
+![settings](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/44f8a1db-d69c-461a-8814-bf660fc152d2)
+![settings2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/78653138/0918b1e2-730b-46bf-a372-73e2fe948d5a)
+
+
+</details>
 
 ## Abwesenheit
 ![Abwesenheit](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/4ce76818-aec6-42db-9da7-e3c33ab56b97)
