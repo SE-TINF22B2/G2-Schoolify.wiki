@@ -53,6 +53,7 @@
 </details>
 
 # Admin
+Information: keine Mobile Ansicht für Adminseite vorgesehen, da ein Admin nur von einem Desktop PC aus arbeiten soll!
 ## Klassen Liste
 ![Klassen Liste](https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/519f01d4-0702-4a9b-a932-89a383f5bdb9)
 
