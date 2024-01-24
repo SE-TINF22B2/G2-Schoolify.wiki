@@ -5,6 +5,10 @@ Ordnerstruktur Frontend
 │   ├── klassen
 │   │   └── schueler
 │   └── lehrer
+├── components
+│   ├── navbar.tsx
+│   ├── notifications.tsx
+│   └── weather.tsx
 ├── klassenbuch
 ├── layout.tsx
 ├── mensa
@@ -16,6 +20,7 @@ Ordnerstruktur Frontend
 │   ├── einstellungen
 │   └── login
 ├── page.tsx
+└── stundenplan
 └── stundenplan
 ```
 
