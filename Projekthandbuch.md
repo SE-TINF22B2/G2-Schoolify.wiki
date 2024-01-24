@@ -13,6 +13,7 @@ Ordnerstruktur Frontend
 │   ├── lehrer
 │   └── schueler
 ├── nutzer
+│   ├── einstellungen
 │   └── login
 ├── page.tsx
 └── stundenplan
