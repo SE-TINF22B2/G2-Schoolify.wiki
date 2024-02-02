@@ -21,6 +21,15 @@ Ordnerstruktur Frontend
 │   └── login
 ├── page.tsx
 └── stundenplan
-└── stundenplan
 ```
 
+Ordnerstruktur Backend
+```bash
+├── students
+
+├── auth
+│   ├── tokens
+│   └── users
+├── lesson
+└── (settings)
+```
