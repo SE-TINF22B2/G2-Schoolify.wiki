@@ -25,11 +25,17 @@ Ordnerstruktur Frontend
 
 Ordnerstruktur Backend
 ```bash
-├── students
-
 ├── auth
 │   ├── tokens
 │   └── users
+├── teacher
+├── class
+├── student
+├── admin
+├── event
 ├── lesson
+├── test
+├── grade
+├── meal
 └── (settings)
 ```
