@@ -9,9 +9,9 @@ Grundsätzlich wird alles in unserem Projekt auf GitHub auf Deutsch verfasst, so
 ### Commit Messages
 Bereich | Nachricht
 -- | --
-Dokumentation | DOC: <nachricht>
-Frontend | FE: <nachricht>
-Backend | BE: <nachricht>
+Dokumentation | DOC: \<nachricht>
+Frontend | FE: \<nachricht>
+Backend | BE: \<nachricht>
 
 
 
