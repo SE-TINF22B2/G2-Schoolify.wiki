@@ -4,7 +4,7 @@ In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 
 ### Sprachen
-Grundsätzlich wird alles in unserem Projekt auf Deutsch verfasst, soweit es die Sprache hergibt.
+Grundsätzlich wird alles in unserem Projekt auf GitHub auf Deutsch verfasst, soweit es die Sprache hergibt. Bei der Entwicklung wird hauptsächlich auf Englisch zurückgegriffen.
 
 ### Commit Messages
 
