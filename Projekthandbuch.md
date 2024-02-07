@@ -71,3 +71,6 @@ Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem I
 
 ### Projektmitglieder
 Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+
+### Statusreport
+Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports](https://github.com/SE-TINF22B2/G2-Schoolify/discussions/categories/status-berichte)
