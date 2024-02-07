@@ -1,3 +1,16 @@
+In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
+
+## GitHub
+In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
+
+### Sprachen
+Grundsätzlich wird alles in unserem Projekt auf Deutsch verfasst, soweit es die Sprache hergibt.
+
+### Commit Messages
+
+
+
+
 Ordnerstruktur Frontend
 ```bash
 ├── abwesenheit
