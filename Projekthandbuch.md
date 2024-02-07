@@ -13,6 +13,9 @@ Dokumentation | DOC: \<nachricht>
 Frontend | FE: \<nachricht>
 Backend | BE: \<nachricht>
 
+### Issues
+Issues sollten immer, wenn möglich, einer oder mehreren User-Stories zugeordnet werden. 
+
 
 
 
