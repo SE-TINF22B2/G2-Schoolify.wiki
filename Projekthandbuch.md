@@ -23,27 +23,27 @@ Die Teams werden in kürze festgelegt.
 
 ### Ordnerstruktur Frontend
 ```bash
-├── abwesenheit
+├── absence
 ├── admin
-│   ├── klassen
-│   │   └── schueler
-│   └── lehrer
+│   ├── courses
+│   │   └── students
+│   └── teacher
 ├── components
 │   ├── navbar.tsx
 │   ├── notifications.tsx
 │   └── weather.tsx
-├── klassenbuch
+├── classbook
 ├── layout.tsx
-├── mensa
-│   └── speiseHinzufuegen
-├── noten
-│   ├── lehrer
-│   └── schueler
-├── nutzer
-│   ├── einstellungen
+├── food
+│   └── addFood
+├── grades
+│   ├── teacher
+│   └── students
+├── user
+│   ├── settings
 │   └── login
 ├── page.tsx
-└── stundenplan
+└── timetable
 ```
 
 ### Ordnerstruktur Backend
