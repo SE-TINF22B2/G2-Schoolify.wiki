@@ -70,4 +70,4 @@ In diesem Kapitel sind weitere Vorgehensweisen in unserem Projekt definiert.
 Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem Issue steht der estimated effort, sollte ein Issue fertig bearbeitet sein, muss der actual effort auch eingetragen werden.
 
 ### Projektmitglieder
-Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: 
+Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
