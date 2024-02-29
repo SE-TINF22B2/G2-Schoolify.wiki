@@ -7,11 +7,7 @@ In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 Grundsätzlich wird alles in unserem Projekt auf GitHub auf Deutsch verfasst, soweit es die Sprache hergibt. Bei der Entwicklung wird hauptsächlich auf Englisch zurückgegriffen.
 
 ### Commit Messages
-Bereich | Nachricht
--- | --
-Dokumentation | DOC: \<nachricht>
-Frontend | FE: \<nachricht>
-Backend | BE: \<nachricht>
+Commit Messages werden klar und deutlich gehalten, nicht zu viele Sachen gleichzeitig commiten.
 
 ### Issues
 Issues sollten immer, wenn möglich, einer oder mehreren User-Stories zugeordnet werden. 
