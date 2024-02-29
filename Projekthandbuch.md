@@ -23,6 +23,7 @@ Es müssen immer 2 andere Mitglieder des Teams ein PR mergen. Wir werden 3er Tea
 |Jere| Yannis|
 |Til| Marvin|
 |Gerrit|Lara|
+⚠️ Bei kleinen Änderungen, die für andere notwendig sind, kann dieses Vorgehen umgangen werden, sollte aber mit mindestens einer anderen Person abgesprochen sein und den anderen Mitgliedern mitgeteilt werden!
 
 ### Ordnerstruktur Frontend
 ```bash
