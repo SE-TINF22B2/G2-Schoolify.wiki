@@ -19,6 +19,7 @@ Der erwartete Aufwand wird in Personenstunden angegeben. Jedes Mitglied muss, so
 ### PR-Vorgehen
 Es müssen immer 2 andere Mitglieder des Teams ein PR mergen. Wir werden 3er Teams bilden, die sich gegenseitig bei den PR kontrollieren, damit immer alle wissen, wer was getan hat. Tests sind pflicht, sollten aber eher grob gehalten werden und müssen nicht jede kleinste Use-case abdecken (aber die wichtigsten müssen abgedeckt werden!). Pro issues wird auch nur ein PR aufgemacht, um die Übersicht zu behalten.
 |Team 1 | Team 2|
+|---------|--------|
 |Jere| Yannis|
 |Til| Marvin|
 |Gerrit|Lara|
