@@ -6,6 +6,12 @@ In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 ### Sprachen
 Grundsätzlich wird alles in unserem Projekt auf GitHub auf Deutsch verfasst, soweit es die Sprache hergibt. Bei der Entwicklung wird hauptsächlich auf Englisch zurückgegriffen.
 
+## Branches
+Wenn für ein Issue eine Branch erstellt werden sollte diese folgendem Format entsprechen:
+````
+Ticket_Nummer-Ticket_Name
+````
+
 ### Commit Messages
 Commit Messages werden klar und deutlich gehalten, nicht zu viele Sachen gleichzeitig commiten.
 
