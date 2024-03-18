@@ -1,11 +1,11 @@
 # ERM Schoolify
-![Blank diagram](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/f22361ab-90b0-4890-b1b9-5b8a356ec609)
+![Blank diagram (1)](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/9d3df890-c796-40eb-b636-bce92c8fce08)
 
 
 
 
 
 # ERM Foodplan
+![Blank diagram (2)](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/9accf9f4-6895-4f3d-9842-62218841f037)
 
-![image (2)](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/e57d3f3a-d1e6-4a47-b187-ccd4c182955b)
 
