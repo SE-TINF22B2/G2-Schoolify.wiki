@@ -9,7 +9,7 @@ Grundsätzlich wird alles in unserem Projekt auf GitHub auf Deutsch verfasst, so
 ### Branches
 Wenn für ein Issue eine Branch erstellt werden, sollte diesem folgenden Format entsprechen:
 ````
-Ticket_Nummer-Ticket-Name-Bitte-Nicht-Zu-Lang
+<Ticket_Nummer>-<Ticket-Name>
 ````
 
 ### Commit Messages
