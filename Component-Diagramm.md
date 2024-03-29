@@ -2,3 +2,10 @@
 
 
 ![Komponenten Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/ca2917d4-a354-4812-9a56-87a9b6f38b6b)
+
+
+### Legende für das Diagram 
+I => Interface 
+U => User / Benutzer
+L => Lehrer
+A => Admin 
