@@ -14,3 +14,4 @@
 * [API-Dokumentation](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/API%E2%80%90Dokumentation)
 * [Datenmodell](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/ERM-Schoolify)
 * [Projekthandbuch](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projekthandbuch)
+* [Komponenten Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Component-Diagramm)
