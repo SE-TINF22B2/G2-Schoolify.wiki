@@ -5,7 +5,7 @@
 
 
 ### Legende für das Diagram 
-I => Interface 
-U => User / Benutzer
-L => Lehrer
-A => Admin 
+I => Interface <br>
+U => User / Benutzer <br>
+L => Lehrer <br>
+A => Admin <br>
