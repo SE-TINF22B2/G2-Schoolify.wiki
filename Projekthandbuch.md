@@ -59,6 +59,10 @@ Es müssen immer 1 andere Mitglieder des Teams ein PR mergen. Wir werden 3er Tea
 
 ### Ordnerstruktur Backend
 ```bash
+├──prisma
+│   ├── data
+│   │   └──  mockdata
+│   └── schema
 ├── auth
 │   ├── tokens
 │   └── users
