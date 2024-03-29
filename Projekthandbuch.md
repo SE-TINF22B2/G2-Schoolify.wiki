@@ -73,6 +73,12 @@ Es müssen immer 1 andere Mitglieder des Teams ein PR mergen. Wir werden 3er Tea
 ├── meal
 └── (settings)
 ```
+#### Nutzung Backend / Script
+npx prisma generate => Generiert den Prisma client um Prisma Funktionen zu nutzten
+npm run migrate:dev => Migrates die ERM in die Datenbank
+npm start => startet die Anwendung ohne extra Mock Daten
+npm start:mock => startet die Anwendung mit extra Mock Daten / Überschreiben der existierende
+
 
 ## Allgemeines
 In diesem Kapitel sind weitere Vorgehensweisen in unserem Projekt definiert.
