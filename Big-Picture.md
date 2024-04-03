@@ -9,7 +9,7 @@ Zentral soll die Lösung folgende Funktionen enthalten:
 1. **Informationssystem**: Termine, aktuelle Nachrichten der Schule, Wetterdienst (Wetter API), Öffnungszeiten und Telefonnummern
 2. **Studenplan**
 3. **Mensaplan**
-4. **Leistungsübersicht** 
+4. **Notenverwaltung** 
 5. **Abwesenheitsverwaltung**
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
@@ -21,7 +21,7 @@ Diese Dokumentation dient der klaren Definition von Erwartungen an die Anwendung
 Unser Projekt, **Schoolify**, verfolgt verschiedene Ziele. Grundsätzlich möchten wir eine Web-Anwendung mit verschiedenen Ansichten der einzelnen Personengruppen einer Schule entwickeln. Wichtig dabei ist vor allem einen grundlegenden Überblick über die Schule und den Schulalltag zu geben. Dazu gehört zum Beispiel das Darstellen des Stundenplans, Mensaplans oder die Veröffentlichung von News. Als externe API möchten wir einen Wetterdienst integrieren, damit Schüler und Lehrer über die Webseite direkt einen Einblick in das Wetter erhalten können und nicht selbstständig in einer weitern Anwendung nachschauen müssen.
 
 Kurz zusammengefasst umfasst das Projekt folgende Ziele:
-1. **Effiziente Schulorganisation**: Schoolify bietet Schülern und Lehrern eine benutzerfreundliche Plattform zur Organisation des Schulalltags, einschließlich Stundenplänen, Mensaplänen, Notenverwaltung inklusive Leistungsübericht, Klassenbuch und Prüfungsterminen.
+1. **Effiziente Schulorganisation**: Schoolify bietet Schülern und Lehrern eine benutzerfreundliche Plattform zur Organisation des Schulalltags, einschließlich Stundenplänen, Mensaplänen, Notenverwaltung inklusive Leistungsübersicht, Klassenbuch und Prüfungsterminen.
 
 2. **Zeitersparnis**: Schüler verbringen weniger Zeit mit dem Suchen nach Informationen und mehr Zeit mit dem Lernen. Lehrer optimieren ihre Terminplanung und die Kommunikation mit Schülern und Eltern.
 
