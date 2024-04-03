@@ -1,5 +1,5 @@
-### Informationssystem
-**Termine und aktuelle Nachrichten der Schule**   
+## 1. Informationssystem
+### Termine und aktuelle Nachrichten der Schule   
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich über aktuelle Ereignisse und Termine zu informieren.
 Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
 Die Termine sollen beispielsweise folgendes beinhalten: 
@@ -26,7 +26,7 @@ Somit können sie sich entsprechend vorbereiten und entscheiden, wie sie zur Sch
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/74531172/2cd82889-1d94-421e-b3d9-c8bcc9efe523"  alt="image.png"/>
 </details>
 
-### Stundenplan
+## 2. Stundenplan
 Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
 <details>
@@ -42,7 +42,7 @@ Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde an
 Die Schulleitung kann den Stundenplan eintragen. Das heißt es können Stunden, die sich wöchentlich wiederholen, sowohl einer Klasse als auch einem Lehrer und Raum zugeordnet und von der Schulleitung eingetragen werden.
 Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombination mit der **Abwesenheitsverwaltung** die Möglichkeit bieten, Stundenausfälle, Vertretungen oder andere Änderungen schnell einzutragen und anzuzeigen, um so Schüler auf dem aktuellsten Stand zu halten. 
 
-### Mensaplan 
+## 3. Mensaplan 
 Das Mensaplan soll Schülern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zu Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
 <details>
     <summary>Mockup</summary>
@@ -60,8 +60,8 @@ Zudem bietet die Anwendung eine Eingabemaske für das Mensapersonal, um die Geri
 </details>
 
 
-### Leistungsübersicht
-Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern einsehen zu können. 
+## 4. Notenverwaltung
+Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern in Form einer Leistungsübersicht einsehen zu können. 
 Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf eines der Fächer klicken. 
 <details>
     <summary>Mockup</summary>
@@ -72,9 +72,18 @@ Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Bl
     </details>
 </details>
 
-Lehrer sollen über eine Eingabemaske die Note eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den Notenwert einzutragen. 
+Lehrkräfte sollen über eine Eingabemaske die Note in eine Leistungsübersicht eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den konkreten Notenwert einzutragen. 
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/51368657-7470-412a-a97c-0f60c80ee266"  alt="image.png"/>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1"  alt="image.png"/>
+</details>
+
+## 5. Abwesenheitsverwaltung
+Die Anwendung soll Schülern und Lehrkräften die Möglichkeiten bieten ihre Abwesenheit einzutragen und der Schule automatisch zu melden. 
+Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte den Grund ihrer Abwesenheit, die Abwesenheitsdauer und bei Bedarf eine zusätzliche Nachricht eintragen können. Diese Meldung soll direkt an das Sekretariat übermittelt werden.
+
+<details>
+    <summary>Mockup</summary>
+    <img width="920" alt="Screenshot 2024-04-03 at 21 35 03" src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155205/50f5c4d5-9df7-4174-bae1-761f33e24751">
 </details>
