@@ -15,4 +15,4 @@
 * [Datenmodell](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/ERM-Schoolify)
 * [Projekthandbuch](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projekthandbuch)
 * [Komponenten Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Component-Diagramm)
-* [Deployment Diagram] 
+* [Deployment Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Deployment-Diagram)
