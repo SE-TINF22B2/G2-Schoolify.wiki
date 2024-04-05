@@ -16,4 +16,4 @@
 * [Projekthandbuch](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projekthandbuch)
 * [Komponenten Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Component-Diagramm)
 * [Deployment Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Deployment-Diagram)
-* [ERM-Schoolify]()
+* [ERM-Schoolify](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/ERM-Schoolify)
