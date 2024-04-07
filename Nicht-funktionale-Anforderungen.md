@@ -1,4 +1,4 @@
-### Sichere Speicherung und Übertragung der Daten
+### Datensicherheit
 Die Anwendung soll Schülern und Lehrern die Möglichkeit geben ihre Daten sicher aufrufen und eintragen zu können, ohne, dass fremde diese einlesen können. 
 Zum einen sollen Schüler die Gewissheit haben, dass ihre Noten nur von Ihnen selbst und dem Lehrer einsehbar sind. Zum anderen müssen Lehrer sich sicher sein können, dass die Noten die sie eintragen zur dem entsprechendem Schüler sichtbar sind. 
 Um dies zu realisieren, nutzen wir die Folgenden Konzepte: 
