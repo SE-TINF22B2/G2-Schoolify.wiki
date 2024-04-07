@@ -4,13 +4,25 @@ In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
 In diesem Kapitel Vorgehensweisen im Projekt definiert.
 
 ### Arbeitszeiterfassung
-Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem Issue steht der estimated effort, sollte ein Issue fertig bearbeitet sein, muss der actual effort auch eingetragen werden.
+Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem Issue steht der _estimated_ effort, sollte ein Issue fertig bearbeitet sein, muss der _actual_ effort auch eingetragen werden.
 
 ### Projektmitglieder
-Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+Unser Team besteht aus 6 Mitgliedern: 
+- Til Weber (Designer & Full Stack Developer)
+- Jeremie Bents (HR, Datenbankadministrator)
+- Marvin Lindner (Designer & Full Stack Developer)
+- Lara Langnau (Designer & Full Stack Developer)
+- Yannis Moser (SCRUM Master, Datenbankadministrator)
+- Gerrit Grätz (Product Owner)
 
 ### Statusreport
 Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports](https://github.com/SE-TINF22B2/G2-Schoolify/discussions/categories/status-berichte)
+
+### Wöchentliche Meetings
+Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseitig auf den aktuellsten Stand zu bringen. Zusätzlich gibt es auch untereinander immer wieder Absprachen, die über WhatsApp oder Teams gehalten werden.
+
+### Prozesse für Change Requests oder neuen Anforderungen
+Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, wird dies mit allen Mitgliedern abgesprochen. Das kann einerseits in den wöchentlichen Meetings, aber auch zwischendurch per WhatsApp oder Teams passieren.
 
 ## GitHub
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
