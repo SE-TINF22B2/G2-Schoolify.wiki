@@ -4,7 +4,7 @@ In den folgenden Kapiteln werden die Gründe für die Verwendung dieser Technolo
 
 ## NestJS
 
-Wir haben uns für NestJS als unser BackEnd Framework entschieden.
+Wir haben uns für NestJS als unser Backend Framework entschieden.
 Da unser Schulplanner ein sehr komplexes Projekt wird, ist uns ein modulares und skalierbares Framework wichtig.
 NestJS steht genau für Modularität und Skalierbarkeit, es macht uns möglich unser Projekt in viele kleinere, unabhängige Module zu unterteilen, dies erleichtert Wartung und Skalierung.
 Dazu bietet NestJS uns eine Reihe von Funktionen und Werkzeugen an, die uns die Entwicklung erleichtert. Dazu gehören unter anderem generisches API-Framework, ein Dependency Injection-Framework und ein Testframework.
