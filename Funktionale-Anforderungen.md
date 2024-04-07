@@ -87,3 +87,5 @@ Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte de
     <summary>Mockup</summary>
     <img width="920" alt="Screenshot 2024-04-03 at 21 35 03" src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155205/50f5c4d5-9df7-4174-bae1-761f33e24751">
 </details>
+
+## 5. Kontoverwaltung
