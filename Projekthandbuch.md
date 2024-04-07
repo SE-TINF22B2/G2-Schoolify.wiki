@@ -39,6 +39,10 @@ Wenn für ein Issue eine Branch erstellt werden, sollte diesem folgenden Format 
 ### Commit Messages
 Commit Messages werden klar und deutlich gehalten, nicht zu viele Sachen gleichzeitig commiten.
 
+### Tests
+In unserem Projekt schreiben wir Unit tests für alle Komponenten, um deren Funktionalität jederzeit prüfen zu können. Dafür verwenden wir das bei NestJS eingebaute _TestingModule_, welches das Jest framework verwendet. Dadurch können externe Funktionen gemocked werden und die Unit tests testen auch wirklich nur die Funktion in ihrer selbstständigen Funktionalität.
+Für das Frontend werden erstmal keine Tests vorgesehen, da während der Entwicklung ständig getestet wird, ob alles so aussieht und funktioniert wie geplant. 
+
 ### Issues
 Issues sollten immer, wenn möglich, einer oder mehreren User-Stories zugeordnet werden. 
 Für jedes Issue, werden aus GitHub dann branches erstellt, in denen entwickelt wird. Zudem muss in jedem Issue die einzelnen Tasks dafür festgehalten werden, damit auch andere ein Issue bearbeiten können, die das nicht erstellt haben.
