@@ -44,9 +44,6 @@ In unserem Projekt schreiben wir Unit tests für alle Komponenten, um deren Funk
 
 Für das Frontend werden erstmal keine Tests vorgesehen, da während der Entwicklung ständig getestet wird, ob alles so aussieht und funktioniert wie geplant. 
 
-### Sonstige Richtlinien für die Implementierung
-Grundsätzlich gibt es wenig Richtlinien bei der Implementierung. 
-
 ### Issues
 Issues sollten immer, wenn möglich, einer oder mehreren User-Stories zugeordnet werden. 
 Für jedes Issue, werden aus GitHub dann branches erstellt, in denen entwickelt wird. Zudem muss in jedem Issue die einzelnen Tasks dafür festgehalten werden, damit auch andere ein Issue bearbeiten können, die das nicht erstellt haben.
