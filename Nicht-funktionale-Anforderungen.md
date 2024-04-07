@@ -11,5 +11,5 @@ Um dies zu realisieren, nutzen wir die Folgenden Konzepte:
 Die Anwendung soll allen Nutzern die Möglichkeit geben Informationen möglichst schnell und von überall abrufen zu können. 
 Dafür werden folgende Funktionalitäten bereitgestellt:
 * **Übersichtliches Design:** Die Anwendung soll möglichst intuitiv bedienbar sein.
-* **wichtige Informationen auf einen Blick:** Die Startseite soll einen Überblick über alles Wichtige des Tages liefern.
+* **Wichtige Informationen auf einen Blick:** Die Startseite soll einen Überblick über alles Wichtige des Tages liefern.
 * **Responsive Design:** Die Anwendung soll für Schüler sowohl auf dem Handy als auch auf dem PC bedienbar sein. Die Seiten passen sich dementsprechend an, um immer eine gute Benutzererfahrung gewährleisten zu können.  
