@@ -1,5 +1,5 @@
 
-## Next.JS
+## Next.js
 ### Erklärung
 Next.js ist ein Full-Stack React Framework. Dabei stellt es fast alle Erweiterungen und Features, um ein performantes Frontend zu Verfügung zu stellen. Die wichtigsten dieser Erweiterung sind: 
 - Eingebaute Route Handler 
