@@ -1,5 +1,17 @@
 In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
 
+## Projektorganisation
+In diesem Kapitel Vorgehensweisen im Projekt definiert.
+
+### Arbeitszeiterfassung
+Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem Issue steht der estimated effort, sollte ein Issue fertig bearbeitet sein, muss der actual effort auch eingetragen werden.
+
+### Projektmitglieder
+Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+
+### Statusreport
+Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports](https://github.com/SE-TINF22B2/G2-Schoolify/discussions/categories/status-berichte)
+
 ## GitHub
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 
@@ -83,15 +95,3 @@ npm run migrate:dev => Migrates die ERM in die Datenbank <br>
 npm start => startet die Anwendung ohne extra Mock Daten <br>
 npm start:mock => startet die Anwendung mit extra Mock Daten / Überschreiben der existierende <br>
 
-
-## Allgemeines
-In diesem Kapitel sind weitere Vorgehensweisen in unserem Projekt definiert.
-
-### Arbeitszeiterfassung
-Jedes Mitglied kümmert sich selber darum, wie die Zeit erfasst wird. In jedem Issue steht der estimated effort, sollte ein Issue fertig bearbeitet sein, muss der actual effort auch eingetragen werden.
-
-### Projektmitglieder
-Die einzelnen Projektmitglieder und deren Rollen sind in auf folgender Seite definiert: [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
-
-### Statusreport
-Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports](https://github.com/SE-TINF22B2/G2-Schoolify/discussions/categories/status-berichte)
