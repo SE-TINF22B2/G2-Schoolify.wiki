@@ -21,6 +21,7 @@ NextUI und shadcn/ui sind beides React Komponentenbibliotheken. Vorgefertigte Ko
 - Wir müssen keine Komponenten selbst designen und nur wenig CSS benutzen 
 - Design bleibt konsistent durch wiederverwendbare Komponenten
 - Komponenten können personalisiert werden und dadurch an unsere Ansprüche angepasst werden 
+- Figma Template für MockUps
 
 ### Warum haben wir uns für 2 Komponentenbibliotheken entschieden?
 - Wir haben uns bei den MockUps an den Komponenten orientiert 
