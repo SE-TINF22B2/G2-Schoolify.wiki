@@ -12,4 +12,18 @@ Next.js ist ein Full-Stack React Framework. Dabei stellt es fast alle Erweiterun
 - Der eingebaute Route Handler ist für uns wichtig, da wir mehrere Seiten und Unterseiten benötigen und wir mit dem vorgegeben Aufbau von Next.js bereits **fertige Routen** als auch einen **übersichtlichen Aufbau** des Programmcodes haben. 
 - Viele Seiten oder Komponenten unseres Schulplaners sind schon serverseitig renderbar, da sie sich nicht ständig ändern und oft nur Informationen anzeigen. (aktuelle Neuigkeiten, Stundenplan, Mensaplan) Mit Serverseitigen Rendering kann so eine deutlich bessere Performance erzielt werden.
 
+## NextUI und shadcn/ui
+### Erklärung 
+NextUI und shadcn/ui sind beides React Komponentenbibliotheken. Vorgefertigte Komponenten wie Buttons, Cards oder Tabellen können somit verwendet werden, die meist auch schon responsive sind.
+
+### Warum haben wir uns für Komponentenbibliotheken entschieden?
+- Durch die Verwendung von Komponentenbibliotheken sparen wir Zeit bei der Entwicklung des Frontends 
+- Wir müssen keine Komponenten selbst designen und nur wenig CSS benutzen 
+- Design bleibt konsistent durch wiederverwendbare Komponenten
+- Komponenten können personalisiert werden und dadurch an unsere Ansprüche angepasst werden 
+
+### Warum haben wir uns für 2 Komponentenbibliotheken entschieden?
+- Wir haben uns bei den MockUps an den Komponenten orientiert 
+- Jedoch hatten beide Bibliotheken Komponenten die wir benutzen wollen, deshalb haben wir beide verwendet
+
  
