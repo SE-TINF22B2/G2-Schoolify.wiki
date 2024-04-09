@@ -25,8 +25,6 @@ Kurz zusammengefasst umfasst das Projekt folgende Ziele:
 
 2. **Zeitersparnis**: Schüler verbringen weniger Zeit mit dem Suchen nach Informationen und mehr Zeit mit dem Lernen. Lehrer optimieren ihre Terminplanung und die Kommunikation mit Schülern und Eltern.
 
-3. **Integration vom Wetterdienst**: Schoolify integriert eine Wetter-API. Dadurch kann die Vorbereitung auf den Schultag durch eine Anpassung an das zu erwartende Wetter erleichtern und optimiert werden.
-
 4. **Lernen in der Praxis**: Als angehende Entwickler möchten wir uns natürlich auch in die richtige "Arbeitswelt" reinversetzen und wichtige Lektionen für den Bereich Softwareentwicklung lernen. Dabei wollen wir uns als Team gegenseitig unterstützen und somit alle Stärken vereinen und Schwächen gegenseitig ausbessern.
 
 
