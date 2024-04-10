@@ -11,6 +11,7 @@ Zentral soll die Lösung folgende Funktionen enthalten:
 3. **Mensaplan**
 4. **Notenverwaltung** 
 5. **Abwesenheitsverwaltung**
+6. **Kontoverwaltung**
 
 Insgesamt trägt Schoolify also dazu bei, den schulischen Alltag für Schüler und Lehrer stressfreier und effizienter zu gestalten.
 
