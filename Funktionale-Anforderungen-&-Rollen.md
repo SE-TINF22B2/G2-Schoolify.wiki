@@ -101,4 +101,12 @@ Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte de
     <img width="920" alt="Screenshot 2024-04-03 at 21 35 03" src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155205/50f5c4d5-9df7-4174-bae1-761f33e24751">
 </details>
 
-## 5. Kontoverwaltung
+## 6. Kontoverwaltung
+Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich an- und abmelden zu können. Dafür soll es eine Eingabemaske zur Anmeldung geben, über welche sich Schüler und Lehrer mit bereitgestellten Zugangsdaten einloggen können. Zudem soll es ein Button zum Abmelden geben.
+
+<details>
+    <summary>Mockup</summary>
+<img width="909" alt="Screenshot 2024-04-10 at 12 29 21" src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155205/1a78cb74-4304-4609-ad4a-dae051fb1cf1">
+</details>
+
+Die Anwendung soll außerdem Admins die Möglichkeit bieten neue Accounts für Schüler und Lehrer zu erstellen oder überflüssige Accounts zu löschen. Dafür sollen Schüler und Lehrer im System gespeichert und Zugangsdaten für ihre Accounts generiert werden können.
