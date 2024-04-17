@@ -6,7 +6,6 @@ Viele Aspekte der Anwendung basieren auf einem rollenbasierten Konzept. Dieses R
 
 Die **Admin**-Rolle bezieht sich auf alle administrativen Aufgaben, die nicht von der direkten Zielgruppe bearbeitet werden. Beispiele hierfür sind das Hinzufügen von Daten oder Accounts. 
 Die **Schüler**- und **Lehrer**-Rolle bezieht sich jeweils auf eine der Hauptnutzergruppen. Da Schoolify eine Anwendung zur besseren schulischen Organisation ist, sind diese Rollen relativ selbsterklärend. Diese Rollen werden je für Schüler oder Lehrer spezifische Funktionen genutzt.
-Die **Schüler/Lehrer**-Rolle ist eine Kombinationsrolle, mit der alle Hauptnutzergruppen in eine Rolle vereint werden. Diese Rolle wird demnach für Anwendungsfälle genutzt, die gleichermaßen auf Lehrer und Schüler zutreffen. 
 
 In den weiteren Dokumenten werden diese Rollendefinitionen als Grundlage verwendet.
 
