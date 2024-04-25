@@ -12,7 +12,7 @@ In den weiteren Dokumenten werden diese Rollendefinitionen als Grundlage verwend
 ## 1. Informationssystem
 ### Termine und aktuelle Nachrichten der Schule   
 Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich über aktuelle Ereignisse und Termine zu informieren.
-Ein Punkt davon ist, dass Schüler sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
+Ein Punkt davon ist, dass Schüler und Lehrer sehen können, welche **Termine** anstehen und wann. Das sowohl in einer Kalenderansicht, als auch in einer chronologisch sortieren Übersicht. 
 Die Termine sollen beispielsweise folgendes beinhalten: 
 - Ferienanfang und Ende 
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
