@@ -104,7 +104,7 @@ Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte de
 </details>
 
 ## 6. Kontoverwaltung
-Die Anwendung soll Schülern und Lehrern die Möglichkeit bieten sich an- und abmelden zu können. Dafür soll es eine Eingabemaske zur Anmeldung geben, über welche sich Schüler und Lehrer mit bereitgestellten Zugangsdaten einloggen können. Zudem soll es ein Button zum Abmelden geben.
+Die Anwendung soll Schülern, Lehrern und Admins die Möglichkeit bieten sich an- und abmelden zu können. Dafür soll es eine Eingabemaske zur Anmeldung geben, über welche sich Schüler, Lehrer und Admins mit bereitgestellten Zugangsdaten einloggen können. Zudem soll es ein Button zum Abmelden geben.
 
 <details>
     <summary>Mockup</summary>
