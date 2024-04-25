@@ -20,8 +20,8 @@ Die Termine sollen beispielsweise folgendes beinhalten:
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
 
 Außerdem soll die Anwendung Benachrichtigungen an Schüler und Lehrer versenden. 
-Die Benachrichtigungen sollen Schüler an wichtige Termine wie Klausuren erinnern oder Mitteilen, dass der Lehrer diese korrigiert hat. 
-Lehrer sollen zum Beispiel daran erinnert werden, dass sie Klausuren korrigieren müssen.
+Die Benachrichtigungen sollen Schüler an wichtige Termine wie Klausuren erinnern oder ihnen mitteilen, dass der Lehrer diese korrigiert hat. 
+Lehrer hingegen sollen zum Beispiel daran erinnert werden, dass sie Klausuren korrigieren müssen.
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/16265c8b-46f0-4f41-b310-7eaee362f8a3"  alt="image.png"/>
