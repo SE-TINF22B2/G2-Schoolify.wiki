@@ -18,6 +18,7 @@ Die Termine sollen beispielsweise folgendes beinhalten:
 - Wichtige Schulereignisse (z.B Verabschiedungen oder Schulfeiern)
 
 Ein weiterer Punkt ist das Anzeigen aktueller Nachrichten. Schüler und Lehrer sollen diese in Kurzform auf ihrer Startseite sehen können und bei Interesse den gesamten Artikel lesen können. Zudem sollen Admins die Möglichkeit haben neue Nachrichtenartikel zu verfassen und ggf. mit Bildern für alle zu posten.
+
 Außerdem soll die Anwendung Benachrichtigungen an Schüler und Lehrer versenden. 
 Die Benachrichtigungen sollen Schüler an wichtige Termine wie Klausuren erinnern oder Mitteilen, dass der Lehrer diese korrigiert hat. 
 Lehrer sollen zum Beispiel daran erinnert werden, dass sie Klausuren korrigieren müssen.
@@ -41,7 +42,7 @@ Somit können sie sich entsprechend vorbereiten und entscheiden, wie sie zur Sch
 </details>
 
 ## 2. Stundenplan
-Der Stundenplan soll Schülern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Monatsansicht zu wechseln. 
+Der Stundenplan soll Schülern und Lehrern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Tagesansicht zu wechseln. 
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
 <details>
     <summary>Mockup</summary>
