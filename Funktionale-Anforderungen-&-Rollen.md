@@ -103,6 +103,8 @@ Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte de
     <img width="920" alt="Screenshot 2024-04-03 at 21 35 03" src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155205/50f5c4d5-9df7-4174-bae1-761f33e24751">
 </details>
 
+Zudem soll die Anwendung Lehrern und Admins die Möglichkeit bieten sich die Abwesenheitsmeldungen anzuzeigen. Lehrer sollen dabei die abgemeldeten Schüler für ihre jeweiligen Stunden einsehen können. Admins hingegen sollen alle abgemeldeten Lehrer und Schüler angezeigt bekommen können.
+
 ## 6. Kontoverwaltung
 Die Anwendung soll Schülern, Lehrern und Admins die Möglichkeit bieten sich an- und abmelden zu können. Dafür soll es eine Eingabemaske zur Anmeldung geben, über welche sich Schüler, Lehrer und Admins mit bereitgestellten Zugangsdaten einloggen können. Zudem soll es ein Button zum Abmelden geben.
 <details>
