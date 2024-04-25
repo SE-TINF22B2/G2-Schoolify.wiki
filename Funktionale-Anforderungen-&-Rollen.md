@@ -96,7 +96,7 @@ Lehrkräfte sollen über eine Eingabemaske die Note in eine Leistungsübersicht 
 
 ## 5. Abwesenheitsverwaltung
 Die Anwendung soll Schülern und Lehrkräften die Möglichkeiten bieten ihre Abwesenheit einzutragen und der Schule automatisch zu melden. 
-Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte den Grund ihrer Abwesenheit, die Abwesenheitsdauer und bei Bedarf eine zusätzliche Nachricht eintragen können. Diese Meldung soll direkt an das Sekretariat übermittelt werden.
+Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte den Grund ihrer Abwesenheit, die Abwesenheitsdauer und bei Bedarf eine zusätzliche Nachricht eintragen können. Diese Meldung soll direkt an die Admins übermittelt werden.
 
 <details>
     <summary>Mockup</summary>
