@@ -76,7 +76,7 @@ Zudem bietet die Anwendung eine Eingabemaske für Admins, um die Gerichte eintra
 
 
 ## 4. Notenverwaltung
-Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in den ihren entsprechenden Fächern in Form einer Leistungsübersicht einsehen zu können. 
+Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in ihren Fächern in Form einer Leistungsübersicht einsehen zu können. 
 Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Blick alle Fächer mit Durchschnittsnote sehen. Um dann im Detail die Noten der einzelnen Arbeiten und Prüfungsleistungen einsehen zu können, kann der Schüler auf eines der Fächer klicken. 
 <details>
     <summary>Mockup</summary>
