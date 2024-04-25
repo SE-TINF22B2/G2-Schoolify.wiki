@@ -68,7 +68,7 @@ Der Mensaplan soll Schülern und Lehrern die Möglichkeit geben sich über die a
     </details>
 </details>
 
-Zudem bietet die Anwendung eine Eingabemaske für Admins, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
+Zudem soll die Anwendung eine Eingabemaske für Admins bieten, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/c50e0f75-e26f-4585-8639-066099574c42"  alt="image.png"/>
@@ -87,7 +87,8 @@ Um einen Überblick über alle Noten zu erlangen, kann ein Schüler auf einen Bl
     </details>
 </details>
 
-Lehrkräfte sollen über eine Eingabemaske die Note in eine Leistungsübersicht eintragen können, indem sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den konkreten Notenwert einzutragen. 
+Die Anwendung soll Lehrkräften ermöglichen über eine Eingabemaske die Noten ihrer Schüler in eine Leistungsübersicht einzutragen. Dafür sollen sie den Schüler und das Fach auswählen, um dann für eine Prüfungsleistung den konkreten Notenwert eintragen zu können. 
+Außerdem sollen Lehrer eine Übersicht über den Korrekturstatus ihrer Prüfungsleistungen erhalten, indem eine Liste alle aktuellen Leistungen mit ihrem aktuellen Zustand (Ausstehend, In Bearbeitung, Fertig) anzeigt.
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/51368657-7470-412a-a97c-0f60c80ee266"  alt="image.png"/>
