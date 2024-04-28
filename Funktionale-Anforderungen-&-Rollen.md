@@ -42,7 +42,7 @@ Somit können sie sich entsprechend vorbereiten und entscheiden, wie sie zur Sch
 </details>
 
 ## 2. Stundenplan
-Der Stundenplan soll Schülern und Lehrern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer Wochen- und Tagesansicht zu wechseln. 
+Der Stundenplan soll Schülern und Lehrern die Möglichkeit bieten alle ihre Schulstunden eines Tages sehen zu können. Dabei soll die Möglichkeit bestehen, zwischen einer eigenen Wochenansicht und einer Tagesansicht auf der Übersichtsseite zu wechseln. 
 Zudem wird in der Wochenansicht der Raum und der Lehrer der jeweiligen Stunde angezeigt. 
 <details>
     <summary>Mockup</summary>
@@ -58,7 +58,7 @@ Die Schulleitung (Admin) kann den Stundenplan eintragen. Das heißt es können S
 Falls eine Lehrkraft krank oder verhindert ist, soll die Anwendung so in Kombination mit der **Abwesenheitsverwaltung** die Möglichkeit bieten, Stundenausfälle, Vertretungen oder andere Änderungen schnell einzutragen und anzuzeigen, um so Schüler auf dem aktuellsten Stand zu halten. 
 
 ## 3. Mensaplan 
-Der Mensaplan soll Schülern und Lehrern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen zwei Kategorien zur Verfügung stehen, Fleisch Gerichte und vegetarische Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
+Der Mensaplan soll Schülern und Lehrern die Möglichkeit geben sich über die angebotenen Gerichte der Schulmensa zu informieren. Dabei sollen verschiedene Kategorien zur Verfügung stehen, Gerichte mit Schweinefleisch, Rindfleisch oder Fisch und vegetarische oder vegane Gerichte. Die Gerichte werden in einer Wochenansicht bereitgestellt und es kann zwischen der aktuellen und der nächsten Woche gewechselt werden.
 <details>
     <summary>Mockup</summary>
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/cd1e207c-5c78-40ba-ba31-619081a9c4ff"  alt="image.png"/>
@@ -68,12 +68,7 @@ Der Mensaplan soll Schülern und Lehrern die Möglichkeit geben sich über die a
     </details>
 </details>
 
-Zudem soll die Anwendung eine Eingabemaske für Admins bieten, um die Gerichte eintragen und ändern zu können. Dafür kann das Gericht, ein Bild, die Kategorie (Fleisch oder vegetarisch) und der Tag ausgewählt werden.
-<details>
-    <summary>Mockup</summary>
-    <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/c50e0f75-e26f-4585-8639-066099574c42"  alt="image.png"/>
-</details>
-
+Zudem soll die Anwendung eine Eingabemaske für Admins bieten, um die Gerichte eintragen und ändern zu können. Dafür sollen die Details zum Gericht angegeben werden können, wie der Titel, eine Beschreibung, Allergene, die Kategorie, der Preis und ein Bild. Zudem soll das Gericht einem bestimmten Tag zugeordnet werden können.
 
 ## 4. Notenverwaltung
 Die Anwendung soll Schülern die Möglichkeiten bieten alle Noten in ihren Fächern in Form einer Leistungsübersicht einsehen zu können. 
