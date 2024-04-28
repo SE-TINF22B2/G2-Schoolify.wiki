@@ -90,6 +90,8 @@ Außerdem sollen Lehrer eine Übersicht über den Korrekturstatus ihrer Prüfung
     <IMG src="https://github.com/SE-TINF22B2/G2-Schoolify/assets/115155185/5348b72c-8dac-441a-a012-78181849cbd1"  alt="image.png"/>
 </details>
 
+Des Weiteren soll die Notenverwaltung Klassen- und Fachlehrern die Möglichkeit bieten die Noten ihrer Schüler einsehen zu können. Fachlehrer sollen dabei nur die Noten der Schüler in Fächern einsehen können, in denen sie die Schüler selbst unterrichten. Dafür sollen sie sich jeweils eine Liste mit den einzelnen Noten anzeigen lassen können
+
 ## 5. Abwesenheitsverwaltung
 Die Anwendung soll Schülern und Lehrkräften die Möglichkeiten bieten ihre Abwesenheit einzutragen und der Schule automatisch zu melden. 
 Dafür soll es eine Eingabemaske geben, über welche Schüler und Lehrkräfte den Grund ihrer Abwesenheit, die Abwesenheitsdauer und bei Bedarf eine zusätzliche Nachricht eintragen können. Diese Meldung soll direkt an die Admins übermittelt werden.
