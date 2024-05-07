@@ -36,7 +36,7 @@ Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
 3. **Benachrichtigungen und Erinnerungen**: Schoolify ist mehr als nur ein passives Informationssystem. Es wird Benutzer aktiv mit wichtigen Benachrichtigungen und Erinnerungen über anstehende Aufgaben, Prüfungen und Veranstaltungen unterstützen, um sicherzustellen, dass nichts übersehen wird. 
 
 
-### Prozesse
+### Prozesse (wird noch weiter beschrieben)
 1. Funktionale Anforderungen
 2. User Stories
 3. Issue erstellen mit Labels
