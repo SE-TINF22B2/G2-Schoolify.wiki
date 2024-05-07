@@ -24,6 +24,9 @@ Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseiti
 ### Prozesse für Change Requests oder neuen Anforderungen
 Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, wird dies mit allen Mitgliedern abgesprochen. Das kann einerseits in den wöchentlichen Meetings, aber auch zwischendurch per WhatsApp oder Teams passieren.
 
+### Projektscope
+Im laufe des Projekts musste definiert werden, welche Teile im Scope sind und welche rausfallen. Damit wird definiert, was letztlich im Projekt wirklich umgesetzt (implementiert) werden soll, und was nicht berücksichtigt wird. Dafür wurde jede User-Story gemeinsam evaluiert und entweder mit dem label _Scope_ oder _NoScope_ versehen. Zudem wurde bei allen User-Stories, die nicht zum Scope dazugehören, die entsprechenden Issues geschlossen, damit diese nicht ausversehen bearbeitet werden. Der Projektscope kann daher zum einen bei den User-Stories nachgesehen werden, zum anderen aber wird auch sichergestellt, dass alle Offenen Issues definitiv zum Scope gehören und implementiert werden sollen.
+
 ## GitHub
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 
