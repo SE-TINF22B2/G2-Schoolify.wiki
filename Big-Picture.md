@@ -36,5 +36,12 @@ Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
 3. **Benachrichtigungen und Erinnerungen**: Schoolify ist mehr als nur ein passives Informationssystem. Es wird Benutzer aktiv mit wichtigen Benachrichtigungen und Erinnerungen über anstehende Aufgaben, Prüfungen und Veranstaltungen unterstützen, um sicherzustellen, dass nichts übersehen wird. 
 
 
+### Prozesse
+1. Funktionale Anforderungen
+2. User Stories
+3. Issue erstellen mit Labels
+4. Detaillierte Unter-Issues erstellen
+
+
 ### Zusammenfassung
 Schoolify ist mehr als nur ein Schulplaner. Es ist eine Plattform, die Schülern und Lehrern hilft, ihren schulischen Alltag besser zu organisieren, Zeit zu sparen und Stress zu reduzieren. Mit Funktionen wie Google Maps-Integration und Organisationstools schaffen wir eine moderne, vernetzte Lernumgebung. Gleichzeitig lernen wir als Entwickler-Team wertvolle Lektionen und entwickeln uns weiter. Schoolify - die Zukunft der schulischen Organisation.
