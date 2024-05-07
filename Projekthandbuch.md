@@ -27,6 +27,40 @@ Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, 
 ### Projektscope
 Im laufe des Projekts musste definiert werden, welche Teile im Scope sind und welche rausfallen. Damit wird definiert, was letztlich im Projekt wirklich umgesetzt (implementiert) werden soll, und was nicht berücksichtigt wird. Dafür wurde jede User-Story gemeinsam evaluiert und entweder mit dem label _Scope_ oder _NoScope_ versehen. Zudem wurde bei allen User-Stories, die nicht zum Scope dazugehören, die entsprechenden Issues geschlossen, damit diese nicht ausversehen bearbeitet werden. Der Projektscope kann daher zum einen bei den User-Stories nachgesehen werden, zum anderen aber wird auch sichergestellt, dass alle Offenen Issues definitiv zum Scope gehören und implementiert werden sollen.
 
+### Labels
+Unsere Issues beinhalten einige Labels. Um diese zu verstehen werden sie hier aufgelistet und erläutert.
+Name | Bedeutung
+-- | --
+Backend | Bezieht sich auf das Backend
+Frontend | Bezieht sich auf das Frontend
+Bug | Der aktuelle Stand beinhaltet Fehler, die geändert werden müssen
+Conditional | 
+Documentation | Etwas muss (genauer) dokumentiert werden
+Duplicate | Es gibt bereits ein Issue mit genau diesem Inhalt. Klarheit muss geschafft werden und die Duplikate werden gelöscht.
+Enhancement | Erweiterung einer bereits bestehenden Funktionalität/Dokumentation
+Essential | Es ist wichtig für das Projekt und muss getan werden
+Good First Issue | Für den Einstieg empfehlenswert
+Help wanted | Suche nach jemandem der einem Hilft
+Invalid | Issues, die nicht mehr gültig sind und nach Absprache gelöscht werden
+Nachfrage | Es gibt Unklarheiten im Issue, die geklärt werden müssen
+NeedsReconsideration | Das Issue muss überarbeitet werden und soll deshalb erst übersprungen werden
+Scope | Diese Funktionalität gehört in unseren Scope und muss getan werden
+NoScope | Diese Funktionalität ist nicht (mehr) in unserem Scope und wird vorerst ignoriert
+Optional | Kann getan werden, muss aber nicht
+Phase 0 | Mit diesem Issue kann begonnen werden
+Phase 1 | Es kann erst begonnen werden, wenn eine andere Funktionalität im Voraus abgeschlossen ist
+Phase 2 | Der Zeitpunkt steht noch nicht fest und es wird erst später angefangen
+Question | Weitere Informationen werden zur Bearbeitung benötigt
+User-Story | Dieses Issue bezieht sich auf eine Userstory
+Wontfix | Es wird nicht weiter daran gearbeitet
+Admin | Dieses Issue beeinflusst die Rolle Admin
+Lehrer | Dieses Issue beeinflusst die Rolle Lehrer
+Schüler | Dieses Issue beeinflusst die Rolle Schüler
+Schüler/Lehrer/Admin | Dieses Issue beeinflusst die Rollen Schüler, Lehrer und Admin
+Schüler/Lehrer | Dieses Issue beeinflusst die Rollen Schüler und Lehrer
+
+
+
 ## GitHub
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
 
