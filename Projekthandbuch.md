@@ -21,6 +21,18 @@ Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports]
 ### Wöchentliche Meetings
 Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseitig auf den aktuellsten Stand zu bringen. Zusätzlich gibt es auch untereinander immer wieder Absprachen, die über WhatsApp oder Teams gehalten werden.
 
+### Prozesse
+Um Klarheit über unser Vorgehen von den Funktionalen Anforderungen bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert. <br>Der erste Punkt ist die:
+1. Funktionale Anforderung
+   - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausarbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung.
+2. User Stories
+   - Die User Stories sollen wirkliche Beispiele erläutern und den Use-Case beschreiben. Diese helfen nachzuvollziehen, weshalb bestimmte Funktionalitäten von Nutzen sind.
+3. Issue erstellen mit Labels
+   - Das Issue an sich wird grob beschrieben und als großes Paket erstellt, was bedeutet, dass kleine Details nicht beschrieben werden, jedoch alle Funktionalitäten die benötigt werden. Dennoch zwei separate Issues zum Frontend und Backend.
+   - Unsere Labels schaffen Klarheit, wie das bestimmte Issue einkategorisiert werden kann. Zusätzlich kann ganz einfach nach den Labels gefiltert werden, was den Backend-/Frontend- Entwicklern ein gutes Stück an Zeit spart.
+4. Detaillierte Unter-Issues erstellen
+   - Damit die Issues nicht in groben, großen Blöcken bestehen bleibt, werden solche Issues in weitere, kleinere aufgeteilt. Diese beschreiben die kleinsten Details und sollten nicht mehr als eine Funktionalität beinhalten. Diese Unter-Issues werden in den Ober-Issues verlinkt, als auch das Ober-Issue in den Unter-Issues.
+
 ### Prozesse für Change Requests oder neuen Anforderungen
 Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, wird dies mit allen Mitgliedern abgesprochen. Das kann einerseits in den wöchentlichen Meetings, aber auch zwischendurch per WhatsApp oder Teams passieren.
 
