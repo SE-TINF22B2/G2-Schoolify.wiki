@@ -22,7 +22,9 @@ Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports]
 Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseitig auf den aktuellsten Stand zu bringen. Zusätzlich gibt es auch untereinander immer wieder Absprachen, die über WhatsApp oder Teams gehalten werden.
 
 ### Prozesse
-Um Klarheit über unser Vorgehen von den Funktionalen Anforderungen bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert. <br>Der erste Punkt ist die:
+Um Klarheit über unser Vorgehen von den Funktionalen Anforderungen bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert. <br>Der erste Punkt ist das:
+1. Big Picture
+   - Das Big Picture gibt einen groben Überblick was unser Projekt ist und was es leisten soll.
 1. Funktionale Anforderung
    - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausarbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung.
 2. User Stories
