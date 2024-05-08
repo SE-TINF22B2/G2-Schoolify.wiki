@@ -24,9 +24,9 @@ Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseiti
 ### Prozesse
 Um Klarheit über unser Vorgehen von den Funktionalen Anforderungen bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert. <br>Der erste Punkt ist das:
 1. Big Picture
-   - Das Big Picture gibt einen groben Überblick was unser Projekt ist und was es leisten soll.
+   - Das Big Picture gibt einen groben Überblick was unser Projekt ist. Die Ziele und wichtigsten Merkmale unseres Projekts sind dort definiert. Aus dem Big Picture lassen sich die Funktionalen Anforderungen ableiten.
 1. Funktionale Anforderung
-   - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausarbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung.
+   - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausgearbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung. Aus den Funktionalen Anforderungen werden dann User Stories erstellt.
 2. User Stories
    - Die User Stories sollen wirkliche Beispiele erläutern und den Use-Case beschreiben. Diese helfen nachzuvollziehen, weshalb bestimmte Funktionalitäten von Nutzen sind.
 3. Issue erstellen mit Labels
