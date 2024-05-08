@@ -36,7 +36,7 @@ Neben den Zielen sind zudem folgende Punkte wichtige Merkmale des Projektes:
 3. **Benachrichtigungen und Erinnerungen**: Schoolify ist mehr als nur ein passives Informationssystem. Es wird Benutzer aktiv mit wichtigen Benachrichtigungen und Erinnerungen über anstehende Aufgaben, Prüfungen und Veranstaltungen unterstützen, um sicherzustellen, dass nichts übersehen wird. 
 
 
-### Prozesse (wird noch weiter beschrieben)
+### Prozesse
 Um Klarheit über unser Vorgehen von den Funktionalen Anforderungen bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert. <br>Der erste Punkt ist die:
 1. Funktionale Anforderung
    - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausarbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung.
