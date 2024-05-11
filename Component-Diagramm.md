@@ -1,7 +1,7 @@
 ## Top Level
-![Komponenten Diagramm](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/6c5b79a2-25a1-46e1-b1cd-0910cac2d3c9)
+![1](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/64357b79-e908-41cb-b7a8-2ebbe2830e97)
 ## Top Level Detailed 
-![Top Level Detailed](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/e64841da-2429-4b2d-8154-8af57321a443)
+![3](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/2d9daa43-d764-4575-b350-87961045c1f4)
 ## Detailed Level
-![Component Diagram - Informationssystem](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/b678f152-e2bd-4193-9424-7aed8e02e6e2)
+![2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/3098d36f-15c5-40c7-9f1e-770e44a5c252)
 
