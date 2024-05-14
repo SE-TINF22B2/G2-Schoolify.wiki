@@ -22,18 +22,24 @@ Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports]
 Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseitig auf den aktuellsten Stand zu bringen. Zusätzlich gibt es auch untereinander immer wieder Absprachen, die über WhatsApp oder Teams gehalten werden.
 
 ### Prozesse
-Um Klarheit über unser Vorgehen von dem Big Picture bis hin zu den detaillierten Issues zu schaffen, werden diese hier erläutert: <br>
-1. Big Picture
-   - Das Big Picture gibt einen groben Überblick was unser Projekt ist. Die Ziele und wichtigsten Merkmale unseres Projekts sind dort definiert. Aus dem Big Picture lassen sich die Funktionalen Anforderungen ableiten.
-1. Funktionale Anforderung
-   - Die funktionalen Anforderungen beschreiben, was das fertige Projekt alles leisten soll. Diese werden zu Beginn im Team besprochen und ausgearbeitet. Bei Änderungsvorschlägen gibt es wieder eine Teamsitzung. Aus den Funktionalen Anforderungen werden dann User Stories erstellt.
-2. User Stories
-   - Die User Stories sollen wirkliche Beispiele erläutern und den Use-Case beschreiben. Diese helfen nachzuvollziehen, weshalb bestimmte Funktionalitäten von Nutzen sind.
-3. Issue erstellen mit Labels
-   - Das Issue an sich wird grob beschrieben und als großes Paket erstellt, was bedeutet, dass kleine Details nicht beschrieben werden, jedoch alle Funktionalitäten die benötigt werden. Dennoch zwei separate Issues zum Frontend und Backend.
-   - Unsere Labels schaffen Klarheit, wie das bestimmte Issue einkategorisiert werden kann. Zusätzlich kann ganz einfach nach den Labels gefiltert werden, was den Backend-/Frontend- Entwicklern ein gutes Stück an Zeit spart.
-4. Detaillierte Unter-Issues erstellen
-   - Damit die Issues nicht in groben, großen Blöcken bestehen bleibt, werden solche Issues in weitere, kleinere aufgeteilt. Diese beschreiben die kleinsten Details und sollten nicht mehr als eine Funktionalität beinhalten. Diese Unter-Issues werden in den Ober-Issues verlinkt, als auch das Ober-Issue in den Unter-Issues.
+Klarstellung der Prozesse:
+
+Unser Ziel ist es, den Zusammenhang zwischen den verschiedenen Komponenten (Big Picture, Anforderungen usw.) und deren schrittweise Aufgliederung zu verdeutlichen, um ein besseres Verständnis für unsere Use Cases zu ermöglichen.
+
+Big Picture:
+Das Big Picture bietet einen groben Überblick über unser Projekt und definiert seine Ziele und wichtigsten Merkmale. Von hier aus lassen sich die funktionalen Anforderungen ableiten.
+
+Funktionale Anforderungen:
+Die funktionalen Anforderungen beschreiben, was das fertige Projekt leisten soll. Diese werden im Team erarbeitet und diskutiert. Änderungsvorschläge werden in Teamsitzungen behandelt. Aus den funktionalen Anforderungen werden User Stories entwickelt.
+
+User Stories:
+User Stories dienen dazu, konkrete Beispiele zu geben und Use Cases zu beschreiben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten nützlich sind.
+
+Erstellung von Issues mit Labels:
+Ein Issue wird grob beschrieben und als großes Paket erstellt, wobei kleine Details ausgelassen werden, aber alle benötigten Funktionalitäten enthalten sind. Es werden separate Issues für das Frontend und das Backend erstellt. Unsere Labels bieten eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können.
+
+Erstellung von detaillierten Unter-Issues:
+Um sicherzustellen, dass Issues nicht aus großen, groben Blöcken bestehen, werden sie in kleinere Unter-Issues aufgeteilt, die die kleinsten Details beschreiben und jeweils nur eine Funktionalität umfassen. Diese Unter-Issues sind mit den Ober-Issues verknüpft, und umgekehrt.
 
 ### Prozesse für Change Requests oder neuen Anforderungen
 Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, wird dies mit allen Mitgliedern abgesprochen. Das kann einerseits in den wöchentlichen Meetings, aber auch zwischendurch per WhatsApp oder Teams passieren.
