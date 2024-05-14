@@ -4,6 +4,7 @@ Getting Started
 - [Top Level Detailed](#top-level-detailed) 
 - [Detailed Level](#detailed-level)
 - [Sektions Architektur F.A.](#sektions-architektur-fa)
+    - [Informationssystem](#informationssystem)
     - [Kontoverwaltung](#kontoverwaltung)
 ---
 
@@ -15,5 +16,6 @@ Getting Started
 ## Detailed Level
 ![2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/3098d36f-15c5-40c7-9f1e-770e44a5c252)
 ## Sektions Architektur F.A. 
+### Informationssystem
 ### Kontoverwaltung 
 ![Kontoverwaltung Image](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/69e46f21-e2e4-426c-9cf1-be645e426e64)
