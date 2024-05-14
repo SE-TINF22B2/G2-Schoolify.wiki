@@ -1,4 +1,4 @@
-## Getting Started
+Getting Started
 =============================
 - [Top Level View](#top-level)
 - [Top Level Detailed](#top-level-detailed) 
