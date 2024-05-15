@@ -165,9 +165,18 @@ Es müssen immer 1 andere Mitglieder des Teams ein PR mergen. Wir werden 3er Tea
 ├── meal
 └── (settings)
 ```
-#### Nutzung Backend / Script
+### Nutzung Backend / Script
 npx prisma generate => Generiert den Prisma client um Prisma Funktionen zu nutzten <br>
 npm run migrate:dev => Migrates die ERM in die Datenbank <br>
 npm start => startet die Anwendung ohne extra Mock Daten <br>
 npm start:mock => startet die Anwendung mit extra Mock Daten / Überschreiben der existierende <br>
+
+## Prozesse der Softwareentwicklung
+In diesem Kapitel sind alle Prozesse der Softwareentwicklung beschrieben, damit alle sich an ein Konzept halten.
+
+### Test-Driven Development
+Wir verfolgen bei der Entwicklung das Konzept des Test-Driven Developments. D.h. bei neuen Features werden zuerst Unit-Tests für jede Komponente geschrieben, damit z.B. In- und Output klar definiert ist. Danach geht es dann an die eigentliche Entwicklung, die über die Unit Tests zu jedem Zeitpunkt überprüft werden kann. Tests werden dabei natürlich auch angepasst und sinnvoll erweitert.
+
+### Richtlinien für die Implementierung
+Grundsätzlich ist jeder Entwickler frei und unabhängig von bestimmten Richtlinien. Es sollen aber z.B. sinnvolle Funktionsnamen, gewählt werden. Zudem haben wir ein Skript _npm run lint_ das vor jedem Merge ausgeführt werden muss, damit z.B. Einrückungen etc. einheitlich sind. Es gibt natürlich, wie im anderen Kapitel bereits erwähnt, eine klare Ordnerstruktur an die sich alle Entwickler halten müssen, damit z.B. die Architektur auch eingehalten wird.
 
