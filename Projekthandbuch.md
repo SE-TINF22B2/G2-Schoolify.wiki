@@ -41,7 +41,7 @@ User Stories:
 User Stories dienen dazu, konkrete Beispiele zu geben und Use Cases zu beschreiben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten nützlich sind.
 
 Erstellung von Issues mit Labels:
-Ein Issue wird grob beschrieben und als großes Paket erstellt, wobei kleine Details ausgelassen werden, aber alle benötigten Funktionalitäten enthalten sind. Es werden separate Issues für das Frontend und das Backend erstellt. Unsere Labels bieten eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können.
+Es werden separate Issues für das Frontend und das Backend erstellt. Die Issues werden dabei schon sehr klein und detailliert beschrieben, damit diese einzelnd bearbeitet werden können. Unsere Labels bieten eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können.
 
 Erstellung von detaillierten Unter-Issues:
 Um sicherzustellen, dass Issues nicht aus großen, groben Blöcken bestehen, werden sie in kleinere Unter-Issues aufgeteilt, die die kleinsten Details beschreiben und jeweils nur eine Funktionalität umfassen. Diese Unter-Issues sind mit den Ober-Issues verknüpft, und umgekehrt.
