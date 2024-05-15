@@ -1,4 +1,9 @@
 In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
+# Inhalt
+- [Projektorganisation](#projektorganisation)
+- [Github](#gitHub)
+- [Prozesse der Softwareentwicklung](#Prozesse-der-Softwareentwicklung)
+---
 
 ## Projektorganisation
 In diesem Kapitel Vorgehensweisen im Projekt definiert.
@@ -82,6 +87,7 @@ Schüler/Lehrer | Dieses Issue beeinflusst die Rollen Schüler und Lehrer
 ### CI/CD-Workflow
 Wir haben kein CI/CD Workflow und werden diesen in dem Projekt nicht berücksichtigen.
 
+---
 
 ## GitHub
 In diesem Kapitel wird beschrieben, wie unser Workflow auf GitHub aussieht.
@@ -170,6 +176,8 @@ npx prisma generate => Generiert den Prisma client um Prisma Funktionen zu nutzt
 npm run migrate:dev => Migrates die ERM in die Datenbank <br>
 npm start => startet die Anwendung ohne extra Mock Daten <br>
 npm start:mock => startet die Anwendung mit extra Mock Daten / Überschreiben der existierende <br>
+
+---
 
 ## Prozesse der Softwareentwicklung
 In diesem Kapitel sind alle Prozesse der Softwareentwicklung beschrieben, damit alle sich an ein Konzept halten.
