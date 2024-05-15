@@ -11,6 +11,8 @@ Getting Started
 
 ## Top Level 
 ![1](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/64357b79-e908-41cb-b7a8-2ebbe2830e97)
+Das vorliegende Komponentendiagramm veranschaulicht die Struktur eines Systems, das in zwei Hauptteile gegliedert ist: den WEB-Client und den Server. Der WEB-Client besteht aus drei Hauptkomponenten, darunter die grafische Benutzeroberfläche (GUI), die eine direkte Interaktion mit dem Benutzer ermöglicht. Der Controller fungiert als Vermittler und steuert die Kommunikation zwischen GUI und Server, während der Writer für das Schreiben von Daten zuständig ist und eng mit dem Controller zusammenarbeitet. Ein Benutzer mit dem Namen "Klick" interagiert mit dem WEB-Client, wodurch eine nahtlose Nutzung des Systems gewährleistet wird. Auf der Serverseite befinden sich ebenfalls drei Schlüsselkomponenten: die Authentifizierungslogik, welche die Benutzeridentität überprüft, die Logik, in der Geschäftsregeln und -logik implementiert sind, sowie das Datenmanagement bzw. das Object-Relational Mapping (ORM), das die Kommunikation mit der Datenbank verwaltet. Ein Element namens "App" fungiert als Schnittstelle zwischen dem Server und dem WEB-Client, wodurch eine effiziente Kommunikation und Datenübertragung ermöglicht wird.
+
 ## Top Level Detailed 
 ![3](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/2d9daa43-d764-4575-b350-87961045c1f4)
 ## Detailed Level
