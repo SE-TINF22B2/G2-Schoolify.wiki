@@ -54,7 +54,7 @@ Name | Bedeutung
 Backend | Bezieht sich auf das Backend
 Frontend | Bezieht sich auf das Frontend
 Bug | Der aktuelle Stand beinhaltet Fehler, die geändert werden müssen
-Conditional | 
+Conditional | Das Issue ist abhängig von einem anderen Issue
 Documentation | Etwas muss (genauer) dokumentiert werden
 Duplicate | Es gibt bereits ein Issue mit genau diesem Inhalt. Klarheit muss geschafft werden und die Duplikate werden gelöscht.
 Enhancement | Erweiterung einer bereits bestehenden Funktionalität/Dokumentation
@@ -79,6 +79,8 @@ Schüler | Dieses Issue beeinflusst die Rolle Schüler
 Schüler/Lehrer/Admin | Dieses Issue beeinflusst die Rollen Schüler, Lehrer und Admin
 Schüler/Lehrer | Dieses Issue beeinflusst die Rollen Schüler und Lehrer
 
+### CI/CD-Workflow
+Wir haben kein CI/CD Workflow und werden diesen in dem Projekt nicht berücksichtigen.
 
 
 ## GitHub
