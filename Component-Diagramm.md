@@ -5,6 +5,8 @@
 - [Sektions Architektur F.A.](#sektions-architektur-fa)
     - [Informationssystem](#informationssystem)
     - [Kontoverwaltung](#kontoverwaltung)
+    - [Notenverwaltung](#notenverwaltung)
+
 ---
 
 
@@ -27,3 +29,5 @@ Der Server unterteilt die anfäglichen Logikkomponenten anhand der F.A.
 ![Component Diagram - Informationssystem](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/e1eda9f7-48de-41ec-a84a-0ed10a76a067)
 ### Kontoverwaltung 
 ![Kontoverwaltung Image](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/69e46f21-e2e4-426c-9cf1-be645e426e64)
+### Notenverwaltung
+![Component Diagram - Notenverwaltung](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/7bf57449-429e-4270-81b9-32cdfac15be0)
