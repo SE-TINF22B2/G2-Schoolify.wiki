@@ -26,7 +26,7 @@ Die detaillierte Ansicht zeigt die verschiedenen Schichten und Module unserer Ar
 
 Auf der Client-Seite kümmern sich die Hauptkomponenten um die Kommunikation und die Veranschaulichung der Daten der verschiedenen Sektionen. Auf der Serverseite gliedern sich die Hauptkomponenten in die gleichen Untergruppen wie auf der Client-Seite. Sie kümmern sich um die verschiedenen Anwendungsgruppen und senden die Daten und Berechnungen zurück an die entsprechenden Schnittstellen der Client-Seite.
 
-Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon vermittelt werden, wie die verschiedenen Teile der Anwendung zusammenarbeiten und welche spezifischen Aufgaben sie erfüllen.
+Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon vermittelt werden, wie die verschiedenen Teile der Anwendung zusammenarbeiten und welche spezifischen Aufgaben sie erfüllen. 
 
 ## Sektions Architektur F.A. 
 ### Informationssystem
