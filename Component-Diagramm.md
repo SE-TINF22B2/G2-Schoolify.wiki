@@ -19,10 +19,14 @@ Auf der Serverseite befinden sich ebenfalls drei Schlüsselkomponenten: die Auth
 ## Top Level Detailed 
 ![2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/3098d36f-15c5-40c7-9f1e-770e44a5c252)
 
-Der WEB-Client ist unverändert im vergleich zum Top level Diagram. Auf der Serverseite gliedern sich mehrere Unterkomponenten. 
-Der Server unterteilt die anfäglichen Logikkomponenten anhand der F.A. 
 
+Das vorliegende Diagramm ist eine detailliertere Ansicht im Vergleich zu dem zuvor gezeigten Diagramm. Es umfasst bereits die Grundstrukturen, nach denen unsere Anwendung unterteilt ist, und enthält Top-Level-Unterkomponenten der einzelnen Hauptkomponenten.
 
+Die detaillierte Ansicht zeigt die verschiedenen Schichten und Module unserer Architektur auf, die die Interaktionen und Abhängigkeiten zwischen den Komponenten verdeutlichen. Die Unterteilung ist nach dem Vorbild unsere [Funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen-&-Rollen) entstanden. Diese sind größtenteils unabhängig voneinander. Funktionen die für alle Sektionen wichtig sind ist zum Beispiel die Authifikation oder das Session-Management.
+
+Auf der Client-Seite kümmern sich die Hauptkomponenten um die Kommunikation und die Veranschaulichung der Daten der verschiedenen Sektionen. Auf der Serverseite gliedern sich die Hauptkomponenten in die gleichen Untergruppen wie auf der Client-Seite. Sie kümmern sich um die verschiedenen Anwendungsgruppen und senden die Daten und Berechnungen zurück an die entsprechenden Schnittstellen der Client-Seite.
+
+Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon vermittelt werden, wie die verschiedenen Teile der Anwendung zusammenarbeiten und welche spezifischen Aufgaben sie erfüllen.
 
 ## Sektions Architektur F.A. 
 ### Informationssystem
