@@ -10,6 +10,7 @@ Das Wiki ist wie folgt gegliedert:
 * 🛠️ [Funktionale Anforderungen & Rollen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Funktionale-Anforderungen-&-Rollen)
 * 🔎 [Nicht funktionale Anforderungen](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Nicht-funktionale-Anforderungen) 
 * 🏞️ [Weitere Mockups](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Weitere-Mockups)
+* 🎛️ [Externer Anbieter](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Anforderung-%E2%80%90-Externer-Anbieter-als-Datenquelle)
 
 ⚙️ Technologien 
 * 🧮 [Backend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%E2%9A%99%EF%B8%8F-Backend)
