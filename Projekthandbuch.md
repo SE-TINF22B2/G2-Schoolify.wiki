@@ -27,20 +27,23 @@ Der wöchentliche Statusreport wird in den Discussions angelegt: [Statusreports]
 Wöchentlich wird ein Meeting mit allen Mitgliedern gehalten, um sich gegenseitig auf den aktuellsten Stand zu bringen. Zusätzlich gibt es auch untereinander immer wieder Absprachen, die über WhatsApp oder Teams gehalten werden.
 
 ### Prozesse
-Klarstellung der Prozesse:
+Da in unserem Projekt keine gesonderten Use Case Diagramme verwendet werden, um den Flow der Anwendung darzustellen, soll im Folgenden unser Prozess zur Abbildung von Use Cases klargestellt werden. Unser Ziel ist es dabei, den Zusammenhang zwischen den verschiedenen Komponenten (Big Picture, Anforderungen usw.) und deren schrittweise Aufgliederung zu verdeutlichen, da genau dieser Verlauf in Kombination mit der wachsenden Aufgliederung unsere Use Cases und den Flow der Anwendung darstellt.
 
-Unser Ziel ist es, den Zusammenhang zwischen den verschiedenen Komponenten (Big Picture, Anforderungen usw.) und deren schrittweise Aufgliederung zu verdeutlichen, um ein besseres Verständnis für unsere Use Cases zu ermöglichen.
+Der Prozess lässt sich in vier Ebenen einteilen:
 
-Big Picture:
-Das Big Picture bietet einen groben Überblick über unser Projekt und definiert seine Ziele und wichtigsten Merkmale. Von hier aus lassen sich die funktionalen Anforderungen ableiten.
+1. Big Picture:
+Das Big Picture bietet als oberste Ebene einen groben Überblick über unser Projekt und definiert seine Ziele und wichtigsten Merkmale. Hier werden die sechs Kernfunktionen unserer Lösung präsentiert. Diese Kernfunktionen können als Obergruppen der weiteren Aufgliederung gesehen werden, sie teilen die Anwendung sozusagen in sechs große Themengebiete ein, in welchen sich die verschiedenen Use Cases bewegen. Aus diesen Kernfunktionen im Big Picture lassen sich die funktionalen Anforderungen ableiten.
 
-Funktionale Anforderungen:
-Die funktionalen Anforderungen beschreiben, was das fertige Projekt leisten soll. Diese werden im Team erarbeitet und diskutiert. Änderungsvorschläge werden in Teamsitzungen behandelt. Aus den funktionalen Anforderungen werden User Stories entwickelt.
+2. Funktionale Anforderungen:
+Die funktionalen Anforderungen sind nach den Kernfunktionen aus dem Big Picture organisiert. Sie führen diese weiter aus. Für jeden Bereich werden konkrete Funktionen beschrieben, die das fertige Projekt in Bezug auf diesen Bereich bieten soll. Um sie möglichst konkret darzustellen werden Formulierungsschablonen verwendet und Mockups zu den Beschreibungen hinzugefügt. 
+Dafür werden die funktionalen Anforderungen im Team erarbeitet und diskutiert. Änderungsvorschläge werden in Teamsitzungen behandelt. 
 
-User Stories:
-User Stories dienen dazu, konkrete Beispiele zu geben und Use Cases zu beschreiben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten nützlich sind.
+Aus den einzelnen funktionalen Anforderungen jeder Kernfunktion werden wiederum mehrere User Stories entwickelt. 
 
-Erstellung von Issues mit Labels:
+3. User Stories:
+Die User Stories dienen dazu, konkrete Beispiele für einzelne Funktionen aus Anwendersicht zu geben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten für welche Nutzer nützlich sind. Im Titel einer User Story ist jeweils eine Zuordnung zu einer Kernfunktionalität angegeben, um wieder einen Bezug zum Big Picture zu erstellen. Inhaltlich bezieht sich eine User Story auf eine funktionale Anforderung. Dabei kann es zu einer funktionalen Anforderung auch mehrere User Stories geben, beispielsweise aus verschiedenen 
+
+4. Erstellung von Issues mit Labels:
 Es werden separate Issues für das Frontend und das Backend erstellt. Die Issues werden dabei schon sehr klein und detailliert beschrieben, damit diese einzelnd bearbeitet werden können. Unsere Labels bieten eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können.
 
 
