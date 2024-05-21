@@ -21,3 +21,10 @@ Die Noten, bzw. die Bewertungen der Schüler durch Lehrer generell ist eine krit
 Die wahrscheinlich einfachste Änderung ist der Teil des Mensaplans. Da dies keine sensiblen Daten sind, muss hier nicht viel beim Datenschutz beachtet werden. Wie aucb bei den anderen Komponenten muss bewertet werden, in welcher Art und Weise der Mensaplan zur Verfügung gestellt wird. Passen die Schnittstellen, kann unsere Backend Komponente vollständig weggelassen werden und unser Frontend könnte sich den Mensaplan direkt vom externen Partner ziehen. Eine separate Speicherung des Mensaplans auf unserer Datenbank wäre dadurch nichtmehr notwendig, was unsere Architektur nochmal vereinfachen würde.
 
 # Zusammenfassung
+Es sollte jeder Teil unserer Anwendung betrachtet und bewertet werden. Gerade bei sensiblen Daten über Lehrer und Schüler muss genauer hingeguckt werden. Je nach Ausmaß der Funktionalitäten unseres externen Partners könnten jedoch einige Teile unseres Backends entfernt werden, was unsere Architektur erheblich verkleinern würde. Zum jetzigen Zeitpunkt wäre dies eine deutliche Vereinfachung des Implementationsaufwands im Backend. Für das Frontend würde sich lediglich die Quelle der Daten verändern. Es sollte aber trotzdem in Betracht gezogen werden, ob ein eigenes Backend als "Zwischenkomponente" sinnvoll wäre. Diese könnten dann die Daten des externen Partners vernünftig aufbereiten und unserem Frontend passend zur Verfügung stellen. 
+
+## Notwendige Aufgaben
+- Bewertung der Schnittstellen des externen Anbieters
+- Bewertung des Umfangs des externen Anbieters
+- Anpassung der Architektur durch z.B. Entfernen eigener Komponenten
+- Im Falle einer guten und vollständigen Funktionalität des externen Partners: Evaluierung der Notwendigkeit einer eigenen Datenbank
