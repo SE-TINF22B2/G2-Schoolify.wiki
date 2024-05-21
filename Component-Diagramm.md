@@ -36,5 +36,5 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 ![Kontoverwaltung Image](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/69e46f21-e2e4-426c-9cf1-be645e426e64)
 ### Notenverwaltung
 ![Component Diagram - Notenverwaltung](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/7bf57449-429e-4270-81b9-32cdfac15be0)
-### Studenplan
+### Stundenplan
 ![Component Diagram - Studenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/a73e6e02-7ba8-4ac6-a3b1-d55d461dc0cf)
