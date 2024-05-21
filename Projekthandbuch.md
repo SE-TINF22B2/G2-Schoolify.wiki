@@ -38,14 +38,20 @@ Das Big Picture bietet als oberste Ebene einen groben Überblick über unser Pro
 Die funktionalen Anforderungen sind nach den Kernfunktionen aus dem Big Picture organisiert. Sie führen diese weiter aus. Für jeden Bereich werden konkrete Funktionen beschrieben, die das fertige Projekt in Bezug auf diesen Bereich bieten soll. Um sie möglichst konkret darzustellen werden Formulierungsschablonen verwendet und Mockups zu den Beschreibungen hinzugefügt. 
 Dafür werden die funktionalen Anforderungen im Team erarbeitet und diskutiert. Änderungsvorschläge werden in Teamsitzungen behandelt. 
 
-Aus den einzelnen funktionalen Anforderungen jeder Kernfunktion werden wiederum mehrere User Stories entwickelt. 
+Aus den einzelnen funktionalen Anforderungen jeder Kernfunktion werden mehrere User Stories entwickelt. Dabei kann es zu einer funktionalen Anforderung auch mehrere User Stories geben, beispielsweise aus der Sicht verschiedener Nutzer.
 
 3. User Stories:
-Die User Stories dienen dazu, konkrete Beispiele für einzelne Funktionen aus Anwendersicht zu geben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten für welche Nutzer nützlich sind. Im Titel einer User Story ist jeweils eine Zuordnung zu einer Kernfunktionalität angegeben, um wieder einen Bezug zum Big Picture zu erstellen. Inhaltlich bezieht sich eine User Story auf eine funktionale Anforderung. Dabei kann es zu einer funktionalen Anforderung auch mehrere User Stories geben, beispielsweise aus verschiedenen 
+Die User Stories dienen dazu, konkrete Beispiele für einzelne Funktionen aus Anwendersicht zu geben. Sie helfen dabei zu verstehen, warum bestimmte Funktionalitäten für welche Nutzer nützlich sind. Im Titel einer User Story ist jeweils eine Zuordnung zu einer Kernfunktionalität angegeben, um wieder einen Bezug zum Big Picture zu erstellen. Inhaltlich bezieht sich eine User Story auf eine funktionale Anforderung und versuchen diese Anwendungsfälle zu ergänzen. 
+
+Zu jeder User Story gibt es wiederum mehrere Issues zur Implementierung. Diese werden extra bei der User Story verlinkt, um den genauen Zusammenhang zu kennzeichnen. 
 
 4. Erstellung von Issues mit Labels:
-Es werden separate Issues für das Frontend und das Backend erstellt. Die Issues werden dabei schon sehr klein und detailliert beschrieben, damit diese einzelnd bearbeitet werden können. Unsere Labels bieten eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können.
+Es werden (zum Teil mehrere) separate Issues für das Frontend und das Backend pro User Story erstellt. Die Issues werden dabei klein und detailliert beschrieben, damit diese einzeln bearbeitet werden können. So werden die Use Cases, die über die vorherigen Stufen bereits entstanden sind, weiter aufgefächert und um konkrete Vorstellungen zu Design, Funktionsweise und Architektur ergänzt. 
+In den Issues wird, ebenso wie in der User Story, ein Zusammenhang zu den anderen Ebenen hergestellt, indem immer die zugehörige User Story verlinkt ist und die Kernfunktion im Titel steht.
+Unsere Labels bieten dabei eine klare Kategorisierung der Issues. Dadurch können Backend- und Frontend-Entwickler effizienter arbeiten, da sie nach Labels filtern können. 
 
+
+Insgesamt bildet die gestaffelte Aufgliederung der Kernfunktionen aus dem Big Picture bis hin zu den Issues für jedes Issue einen klaren Verlauf, dessen Abschnitte schlussendlich zusammen den Use Case darstellen und mit jeder Stufe weiter ausführen und ergänzen.
 
 ### Prozesse für Change Requests oder neuen Anforderungen
 Sollte ein Mitglied eine Änderung fordern oder eine neue Anforderung erkennen, wird dies mit allen Mitgliedern abgesprochen. Das kann einerseits in den wöchentlichen Meetings, aber auch zwischendurch per WhatsApp oder Teams passieren.
