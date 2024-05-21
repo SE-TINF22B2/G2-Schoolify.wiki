@@ -70,9 +70,6 @@ NeedsReconsideration | Das Issue muss überarbeitet werden und soll deshalb erst
 Scope | Diese Funktionalität gehört in unseren Scope und muss getan werden
 NoScope | Diese Funktionalität ist nicht (mehr) in unserem Scope und wird vorerst ignoriert
 Optional | Kann getan werden, muss aber nicht
-Phase 0 | Mit diesem Issue kann begonnen werden
-Phase 1 | Es kann erst begonnen werden, wenn eine andere Funktionalität im Voraus abgeschlossen ist
-Phase 2 | Der Zeitpunkt steht noch nicht fest und es wird erst später angefangen
 Question | Weitere Informationen werden zur Bearbeitung benötigt
 User-Story | Dieses Issue bezieht sich auf eine Userstory
 Wontfix | Es wird nicht weiter daran gearbeitet
