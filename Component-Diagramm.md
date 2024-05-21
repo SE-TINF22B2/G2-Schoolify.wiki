@@ -7,6 +7,7 @@
     - [Kontoverwaltung](#kontoverwaltung)
     - [Notenverwaltung](#notenverwaltung)
     - [Stundenplan](#stundenplan)
+    - [Mensaplan](#mensaplan)
 
 ---
 
@@ -38,4 +39,5 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 ![Component Diagram - Notenverwaltung](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/5100b914-2620-4f43-9548-8dec0d1b49bb)
 ### Stundenplan
 ![Component Diagram - Stundenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/9d17c03c-6dd9-4df2-8caf-482f578aefaf)
-
+### Mensaplan
+![Component Diagram - Notenverwaltung](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/66121a60-186e-46d5-ac7f-9a4eeccd3ef6)
