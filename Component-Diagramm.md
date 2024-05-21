@@ -37,4 +37,5 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 ### Notenverwaltung
 ![Component Diagram - Notenverwaltung](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/7bf57449-429e-4270-81b9-32cdfac15be0)
 ### Stundenplan
-![Component Diagram - Studenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/a73e6e02-7ba8-4ac6-a3b1-d55d461dc0cf)
+![Component Diagram - Stundenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/9d17c03c-6dd9-4df2-8caf-482f578aefaf)
+
