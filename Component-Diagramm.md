@@ -13,13 +13,13 @@
 
 
 ## Top Level 
-![1](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/64357b79-e908-41cb-b7a8-2ebbe2830e97)
+![Komponenten Diagramm](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/39dbf49a-0b79-4893-85b2-37a30cb2470c)
 Das Top-Level Komponentendiagramm veranschaulicht die Struktur des Projektes oberflächlich. Die Struktur wird in zwei Hauptteile unterteilt: den WEB-Client und den Server. Der WEB-Client besteht aus drei Hauptkomponenten, darunter die grafische Benutzeroberfläche (GUI), die eine direkte Interaktion mit dem Benutzer ermöglicht. Der Kontroller fungiert als Vermittler und steuert die Kommunikation zwischen GUI und Server, während es eine externe API-Anbindung für das Anzeigen des Wetters zuständig ist und mit dem Kontroller zusammenarbeitet.
 
 Auf der Serverseite befinden sich ebenfalls drei Schlüsselkomponenten: die Authentifizierungslogik, welche die Benutzeridentität überprüft, die Logik, in der Geschäftsregeln und -logik implementiert sind, sowie das Datenmanagement bzw. das Object-Relational Mapping (ORM), das die Kommunikation mit der Datenbank verwaltet. Eine API fungiert als Schnittstelle zwischen dem Server und dem WEB-Client, wodurch eine effiziente Kommunikation und Datenübertragung ermöglicht wird.
 
 ## Top Level Detailed 
-![2](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/3098d36f-15c5-40c7-9f1e-770e44a5c252)
+![Component Diagram - Detailed Detailed View](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/c5f36f83-d965-4971-a7df-7b3ef876f2a2)
 
 
 Das vorliegende Diagramm ist eine detailliertere Ansicht im Vergleich zu dem zuvor gezeigten Diagramm. Es umfasst bereits die Grundstrukturen, nach denen unsere Anwendung unterteilt ist und die Unterkomponenten der einzelnen Hauptkomponenten.
@@ -32,7 +32,8 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 
 ## Sektions Architektur F.A. 
 ### Informationssystem
-![Component Diagram - Informationssystem](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/e1eda9f7-48de-41ec-a84a-0ed10a76a067)
+![Component Diagram - Informationssystem](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/40b31ff3-6bd3-4a44-8eed-e215d3601f24)
+
 ### Kontoverwaltung 
 ![Kontoverwaltung Image](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/69e46f21-e2e4-426c-9cf1-be645e426e64)
 ### Notenverwaltung
