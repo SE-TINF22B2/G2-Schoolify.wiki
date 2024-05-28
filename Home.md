@@ -4,6 +4,7 @@ Das Wiki ist wie folgt gegliedert:
 
 💡 Allgemeines 
 * 👥 [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+* 🥡 [Planung des Projekts](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projektplanung-bis-Abgabe)
 
 📝 Anforderungen 
 * 🖼️ [Big Picture: Überblick und Ziele](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
