@@ -41,5 +41,5 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 ### Stundenplan
 ![Component Diagram - Stundenplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/9d17c03c-6dd9-4df2-8caf-482f578aefaf)
 ### Mensaplan
-[Component Diagram - Mensaplan.pdf](https://github.com/SE-TINF22B2/G2-Schoolify/files/15417067/Component.Diagram.-.Mensaplan.pdf)
+![Component Diagram - Mensaplan](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/1c4757f5-c325-493d-bf24-6ce0c85d1887)
 
