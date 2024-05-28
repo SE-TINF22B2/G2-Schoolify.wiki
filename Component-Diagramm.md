@@ -33,7 +33,6 @@ Durch diese detaillierte Darstellung soll eine grundlegende Vorstellung davon ve
 ## Sektions Architektur F.A. 
 ### Informationssystem
 ![Component Diagram - Informationssystem](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/40b31ff3-6bd3-4a44-8eed-e215d3601f24)
-Das Informationssystem wird in 3 verschiedene Komponenten unterteilt. Kalender und News sind Funktionen die von unserem Backend und Datenbank übernommen werden. Das Wetter ist eine externe API die uns die Informationen des Wetters mitteilt. 
 ### Kontoverwaltung 
 ![Kontoverwaltung Image](https://github.com/SE-TINF22B2/G2-Schoolify/assets/87710293/69e46f21-e2e4-426c-9cf1-be645e426e64)
 ### Notenverwaltung
