@@ -1,5 +1,6 @@
 💡 Allgemeines 
 * 👥 [Mitglieder](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Mitglieder)
+* 🥡 [Planung](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projektplanung-bis-Abgabe)
 
 📝 Anforderungen 
 * 🖼️ [Big Picture: Überblick und Ziele](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Big-Picture)
