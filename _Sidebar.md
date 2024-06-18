@@ -12,10 +12,8 @@
 * 🖥️ [Frontend](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/%F0%9F%96%A5%EF%B8%8F-Frontend)
 
 📄 Dokumentation
-* [API-Dokumentation](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/API%E2%80%90Dokumentation)
 * [Datenmodell](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/ERM-Schoolify)
 * [Projekthandbuch](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Projekthandbuch)
-* [ERM-Schoolify](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/ERM-Schoolify)
 
 🏗️ Architektur
 * [Komponenten Diagram](https://github.com/SE-TINF22B2/G2-Schoolify/wiki/Component-Diagramm)
