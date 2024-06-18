@@ -1,7 +1,7 @@
 In diesem Dokument befinden sich wichtige Informationen zur Projektorganisation.
 # Inhalt
 - [Projektorganisation](#projektorganisation)
-- [Github](#gitHub)
+- [Unser Repository](#gitHub)
 - [Prozesse der Softwareentwicklung](#Prozesse-der-Softwareentwicklung)
 ---
 
